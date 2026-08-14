@@ -93,7 +93,7 @@ export const pmiContent = {
 
 export const serviceData = {
     service1: {
-        title: { en: 'Your Team is Disorganized', es: 'Tu Equipo Está Desorganizado', ca: 'El Teu Equip Està Desorganitzat' },
+        title: { en: 'Building the Foundations', es: 'Construyendo las Bases', ca: 'Construint les Bases' },
         duration: { en: '~12 weeks', es: '~12 semanas', ca: '~12 setmanes' },
         description: {
             en: 'For teams that need structure fast — I build the systems and habits that keep work moving.',

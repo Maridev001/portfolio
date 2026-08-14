@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import Hero from '../components/Hero';
+import HeroNetwork from '../components/HeroNetwork';
+import AboutMe from '../components/AboutMe';
 import Process from '../components/Process';
 import Experience from '../components/Experience';
 import Values from '../components/Values';
@@ -25,7 +26,8 @@ export default function Home() {
 
     return (
         <>
-            <Hero />
+            <HeroNetwork />
+            <AboutMe />
             <Process />
             <Experience />
             <Values />

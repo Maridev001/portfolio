@@ -47,7 +47,7 @@ export default function Services() {
                 <ServiceCard
                     onClick={() => openService('service1')}
                     icon={icon1}
-                    title={t('service1-title') || 'Your Team is Disorganized'}
+                    title={t('service1-title') || 'Building the Foundations'}
                     duration={t('service1-duration') || '~12 weeks'}
                 />
                 <ServiceCard

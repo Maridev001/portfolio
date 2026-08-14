@@ -11,13 +11,23 @@ export const translations = {
         'nav-contact': 'Contact',
 
         // Hero
-        'hero-hook': 'I help businesses run smoother.',
-        'hero-subtitle': 'Project Manager · Operations Consultant',
-        'hero-description': "I help early-stage startups and small teams run more smoothly — bringing structure to day-to-day operations, clarity to workflows, and consistency to how things get done.\n\nWith a background in UX, product ownership, and project management, I work alongside founders and team leads as an embedded operational partner.",
-        'hero-cta': 'Book a Video Call',
+        'about-badge': 'Solution-Driven',
+        'about-hook': 'Where others see obstacles, I find the way through.',
+        
+        'about-desc': "I help teams move from chaos to clarity — bringing structure, judgment, and a solutions-first way of working that doesn't stop at the first obstacle.\n\nWith a background in Architecture, UX, product ownership, QA testing, and project management, I work closely with founders and team leads as an operational partner.",
+
+        // Hero Network (mesh hero)
+        'hero-net-problema': 'problem',
+        'hero-net-proceso': 'process',
+        'hero-net-solucion': 'solution',
+        'hero-net-line1': 'Where others see a problem,',
+        'hero-net-line2': 'I see the',
+        'hero-net-line2-em': 'solution',
+        'hero-net-desc': 'Structure, clarity, and consistency for teams that want to focus on building, not firefighting.',
+        'hero-net-cta': "Let's talk",
 
         // Trust strip
-        'trust-item1': '5+ years in startup environments',
+        'trust-item1': '6+ years in startup environments',
         'trust-item2': 'UX → Product → Operations',
         'trust-item3': 'Remote & distributed teams',
         'trust-item4': 'CAPM Certified · PMI',
@@ -131,7 +141,7 @@ export const translations = {
 
         // Services packages
         'services-title': 'Support Packages',
-        'service1-title': 'Your Team is Disorganized',
+        'service1-title': 'Building the Foundations',
         'service1-duration': '~12 weeks',
         'service1-desc': 'Light-touch coordination for teams that need structure without the overhead. I step in to organize task flow, facilitate syncs, and keep things from slipping.',
         'service1-item1': 'Sprint & task tracking',
@@ -208,13 +218,23 @@ export const translations = {
         'nav-contact': 'Contacto',
 
         // Hero
-        'hero-hook': 'Ayudo a empresas a funcionar mejor.',
-        'hero-subtitle': 'Project Manager · Consultora de Operaciones',
-        'hero-description': 'Ayudo a startups y equipos pequeños a funcionar con más claridad — aportando estructura a las operaciones del día a día, orden a los flujos de trabajo y consistencia en la ejecución.\n\nCon experiencia en UX, product ownership y gestión de proyectos, trabajo con fundadores y responsables de equipo como socia operativa.',
-        'hero-cta': 'Reservar una Llamada de Descubrimiento',
+        'about-badge': 'Resolutiva',
+        'about-hook': 'Donde otros ven obstáculos, yo encuentro el camino.',
+        
+        'about-desc': 'Ayudo a equipos a pasar del caos a la claridad — aportando estructura, criterio y una forma resolutiva de trabajar que no se detiene ante el primer obstáculo.\n\nCon experiencia en Arquitectura, UX, product ownership, QA testing y gestión de proyectos, trabajo codo a codo con fundadores y responsables de equipo como socia operativa.',
+
+        // Hero Network (mesh hero)
+        'hero-net-problema': 'problema',
+        'hero-net-proceso': 'proceso',
+        'hero-net-solucion': 'solución',
+        'hero-net-line1': 'Donde otros ven un problema,',
+        'hero-net-line2': 'yo veo la',
+        'hero-net-line2-em': 'solución',
+        'hero-net-desc': 'Estructura, claridad y consistencia para equipos que quieren enfocarse en construir, no en apagar incendios.',
+        'hero-net-cta': 'Reservemos una llamada',
 
         // Trust strip
-        'trust-item1': '5+ años en entornos startup',
+        'trust-item1': '+6 años en entornos startup',
         'trust-item2': 'UX → Producto → Operaciones',
         'trust-item3': 'Equipos remotos y distribuidos',
         'trust-item4': 'Certificada CAPM · PMI',
@@ -328,7 +348,7 @@ export const translations = {
 
         // Services packages
         'services-title': 'Paquetes de Apoyo',
-        'service1-title': 'Tu Equipo Está Desorganizado',
+        'service1-title': 'Construyendo las Bases',
         'service1-duration': '~12 semanas',
         'service1-desc': 'Coordinación ligera para equipos que necesitan estructura sin complejidad. Me encargo de organizar el flujo de tareas, facilitar sincronizaciones y evitar que las cosas se pierdan.',
         'service1-item1': 'Seguimiento de sprints y tareas',
@@ -405,13 +425,23 @@ export const translations = {
         'nav-contact': 'Contacte',
 
         // Hero
-        'hero-hook': "Ajudo empreses a funcionar millor.",
-        'hero-subtitle': "Project Manager · Consultora d'Operacions",
-        'hero-description': "Ajudo startups i equips petits a funcionar amb més claredat — aportant estructura a les operacions del dia a dia, ordre als fluxos de treball i consistència en l'execució.\n\nAmb experiència en UX, product ownership i gestió de projectes, treballo amb fundadors i responsables d'equip com a sòcia operativa.",
-        'hero-cta': 'Reservar una Trucada de Descoberta',
+        'about-badge': 'Resolutiva',
+        'about-hook': 'On altres hi veuen obstacles, jo hi trobo el camí.',
+        
+        'about-desc': "Ajudo equips a passar del caos a la claredat — aportant estructura, criteri i una manera de treballar resolutiva que no s'atura davant el primer obstacle.\n\nAmb experiència en Arquitectura, UX, product ownership, QA testing i gestió de projectes, treballo colze a colze amb fundadors i responsables d'equip com a sòcia operativa.",
+
+        // Hero Network (mesh hero)
+        'hero-net-problema': 'problema',
+        'hero-net-proceso': 'procés',
+        'hero-net-solucion': 'solució',
+        'hero-net-line1': 'On altres hi veuen un problema,',
+        'hero-net-line2': 'jo hi veig la',
+        'hero-net-line2-em': 'solució',
+        'hero-net-desc': "Estructura, claredat i consistència per a equips que volen centrar-se a construir, no a apagar incendis.",
+        'hero-net-cta': 'Reservem una trucada',
 
         // Trust strip
-        'trust-item1': '5+ anys en entorns startup',
+        'trust-item1': '+6 anys en entorns startup',
         'trust-item2': 'UX → Producte → Operacions',
         'trust-item3': 'Equips remots i distribuïts',
         'trust-item4': 'Certificada CAPM · PMI',
@@ -525,7 +555,7 @@ export const translations = {
 
         // Services packages
         'services-title': 'Paquets de Suport',
-        'service1-title': 'El Teu Equip Està Desorganitzat',
+        'service1-title': 'Construint les Bases',
         'service1-duration': '~12 setmanes',
         'service1-desc': "Coordinació lleugera per a equips que necessiten estructura sense la complexitat. M'encarrego d'organitzar el flux de tasques, facilitar sincronitzacions i evitar que les coses es perdin.",
         'service1-item1': 'Seguiment de sprints i tasques',
