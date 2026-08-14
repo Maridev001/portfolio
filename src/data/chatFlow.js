@@ -1,4 +1,4 @@
-const chatFlow = {
+export const chatFlow = {
     welcome: {
         bot: "Hi! 👋 I'm here to help you learn more about Marianna's work and services.\n\nWhat would you like to know?",
         options: [
@@ -95,53 +95,3 @@ const chatFlow = {
         ]
     }
 };
-
-function toggleChat() {
-    const win = document.getElementById('chatWindow');
-    const isOpen = win.classList.contains('open');
-    win.classList.toggle('open');
-    if (!isOpen && document.getElementById('chatMessages').children.length === 0) {
-        renderStep('welcome');
-    }
-}
-
-function renderStep(key) {
-    const step = chatFlow[key];
-    if (!step) return;
-
-    const messages = document.getElementById('chatMessages');
-    const options = document.getElementById('chatOptions');
-
-    const msg = document.createElement('div');
-    msg.className = 'chat-msg bot';
-    msg.textContent = step.bot;
-    messages.appendChild(msg);
-    messages.scrollTop = messages.scrollHeight;
-
-    options.innerHTML = '';
-    step.options.forEach(opt => {
-        const btn = document.createElement('button');
-        btn.className = 'chat-opt-btn';
-        btn.textContent = opt.text;
-        btn.onclick = () => selectOption(opt);
-        options.appendChild(btn);
-    });
-}
-
-function selectOption(opt) {
-    const messages = document.getElementById('chatMessages');
-
-    const userMsg = document.createElement('div');
-    userMsg.className = 'chat-msg user';
-    userMsg.textContent = opt.text;
-    messages.appendChild(userMsg);
-    messages.scrollTop = messages.scrollHeight;
-
-    if (opt.next === 'open_cal') {
-        window.open('https://calendly.com/mariprofessional/', '_blank');
-        renderStep('welcome');
-        return;
-    }
-
-    setTimeout(() => renderStep(opt.next), 300);
-}

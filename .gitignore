@@ -11,3 +11,9 @@ Thumbs.db
 # Temporary files
 *~
 *.log
+
+# Node / Vite
+node_modules
+dist
+dist-ssr
+*.local

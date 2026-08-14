@@ -1,4 +1,4 @@
-const translations = {
+export const translations = {
     en: {
         // Nav
         'nav-home': 'Home',
@@ -117,7 +117,7 @@ const translations = {
         'form-not-sure': 'Not sure yet',
         'form-team-label': 'Team size',
         'form-select-short': 'Select',
-        'form-team-op1': 'Solo / freelance',
+        'form-team-op1': 'Solo founder',
         'form-team-op2': '2–5 people',
         'form-team-op3': '5–10 people',
         'form-budget-label': 'Investment range',
@@ -588,117 +588,5 @@ const translations = {
         // Alert messages
         'alert-success': 'Gràcies pel teu missatge! Respondré aviat.',
         'alert-error': "Alguna cosa ha anat malament. Si us plau, torna-ho a intentar o escriu-me directament."
-    }
-};
-
-// Project modal translations
-const projectTranslations = {
-    en: {
-        fundraisin: {
-            title: 'Fund Raisin',
-            description: 'A web3 fundraising platform where I served as embedded Product Manager — coordinating across teams and keeping the product moving from roadmap to release.',
-            role: 'Product Manager',
-            responsibilities: [
-                'Roadmap definition and prioritization across sprint cycles',
-                'Cross-functional coordination (development, design, marketing)',
-                'Stakeholder alignment and regular progress communication',
-                'Launch planning and execution',
-                'Feature prioritization based on user feedback and team capacity'
-            ],
-            technologies: ['Web3', 'Blockchain', 'Smart Contracts', 'DeFi'],
-            impact: 'Guided the product from early planning through to a live, functioning platform in the blockchain fundraising space.',
-            links: [{ text: 'Visit Fund Raisin', url: 'https://www.fundraisin.app' }]
-        },
-        redbridge: {
-            title: 'Redbridge',
-            description: 'A blockchain bridge product requiring tight coordination between distributed technical teams, clear task ownership, and consistent progress tracking.',
-            role: 'Project Manager',
-            responsibilities: [
-                'Cross-team coordination between distributed development groups',
-                'Task management, sprint planning, and backlog organization',
-                'Project documentation and operational oversight',
-                'Timeline management and milestone tracking',
-                'Clear communication flow between technical leads and stakeholders'
-            ],
-            technologies: ['Bridge Technology', 'Blockchain', 'Cross-chain Integration'],
-            impact: 'Kept a complex, distributed team on track through structured coordination and clear communication throughout the project lifecycle.',
-            links: [
-                { text: 'Visit Redbridge Demo', url: 'https://redbridge-demo.red.dev/' },
-                { text: 'Visit red.dev', url: 'https://red.dev' }
-            ]
-        },
-        labels: { role: 'My Role', responsibilities: 'Key Responsibilities', technologies: 'Technologies & Focus Areas', impact: 'Impact', links: 'Project Links' }
-    },
-    es: {
-        fundraisin: {
-            title: 'Fund Raisin',
-            description: 'Una plataforma web3 de recaudación donde ejercí como Product Manager integrada — coordinando entre equipos y manteniendo el producto en movimiento del roadmap al lanzamiento.',
-            role: 'Product Manager',
-            responsibilities: [
-                'Definición del roadmap y priorización a lo largo de los sprints',
-                'Coordinación entre áreas (desarrollo, diseño, marketing)',
-                'Alineación con stakeholders y comunicación de progreso',
-                'Planificación y ejecución del lanzamiento',
-                'Priorización de funcionalidades según feedback y capacidad del equipo'
-            ],
-            technologies: ['Web3', 'Blockchain', 'Smart Contracts', 'DeFi'],
-            impact: 'Acompañé el producto desde la planificación inicial hasta una plataforma viva y funcional en el espacio de recaudación blockchain.',
-            links: [{ text: 'Visitar Fund Raisin', url: 'https://www.fundraisin.app' }]
-        },
-        redbridge: {
-            title: 'Redbridge',
-            description: 'Un producto blockchain bridge que requería coordinación estrecha entre equipos técnicos distribuidos, responsabilidades claras sobre las tareas y seguimiento constante del avance.',
-            role: 'Project Manager',
-            responsibilities: [
-                'Coordinación entre grupos de desarrollo distribuidos',
-                'Gestión de tareas, planificación de sprints y organización del backlog',
-                'Documentación del proyecto y supervisión operativa',
-                'Gestión de plazos y seguimiento de hitos',
-                'Flujo de comunicación claro entre responsables técnicos y stakeholders'
-            ],
-            technologies: ['Tecnología Bridge', 'Blockchain', 'Integración Cross-chain'],
-            impact: 'Mantuve un equipo distribuido y complejo en rumbo a través de coordinación estructurada y comunicación clara a lo largo del ciclo del proyecto.',
-            links: [
-                { text: 'Visitar Demo Redbridge', url: 'https://redbridge-demo.red.dev/' },
-                { text: 'Visitar red.dev', url: 'https://red.dev' }
-            ]
-        },
-        labels: { role: 'Mi Rol', responsibilities: 'Responsabilidades Clave', technologies: 'Tecnologías y Áreas de Enfoque', impact: 'Impacto', links: 'Enlaces del Proyecto' }
-    },
-    ca: {
-        fundraisin: {
-            title: 'Fund Raisin',
-            description: "Una plataforma web3 de recaptació on vaig exercir com a Product Manager integrada — coordinant entre equips i mantenint el producte en moviment del roadmap al llançament.",
-            role: 'Product Manager',
-            responsibilities: [
-                'Definició del roadmap i priorització al llarg dels sprints',
-                "Coordinació entre àrees (desenvolupament, disseny, màrqueting)",
-                "Alineació amb stakeholders i comunicació de progrés",
-                'Planificació i execució del llançament',
-                "Priorització de funcionalitats segons feedback i capacitat de l'equip"
-            ],
-            technologies: ['Web3', 'Blockchain', 'Smart Contracts', 'DeFi'],
-            impact: "Vaig acompanyar el producte des de la planificació inicial fins a una plataforma viva i funcional a l'espai de recaptació blockchain.",
-            links: [{ text: 'Visitar Fund Raisin', url: 'https://www.fundraisin.app' }]
-        },
-        redbridge: {
-            title: 'Redbridge',
-            description: "Un producte blockchain bridge que requeria coordinació estreta entre equips tècnics distribuïts, responsabilitats clares sobre les tasques i seguiment constant de l'avenç.",
-            role: 'Project Manager',
-            responsibilities: [
-                'Coordinació entre grups de desenvolupament distribuïts',
-                'Gestió de tasques, planificació de sprints i organització del backlog',
-                'Documentació del projecte i supervisió operativa',
-                'Gestió de terminis i seguiment de fites',
-                'Flux de comunicació clar entre responsables tècnics i stakeholders'
-            ],
-            technologies: ['Tecnologia Bridge', 'Blockchain', 'Integració Cross-chain'],
-            impact: "Vaig mantenir un equip distribuït i complex en rumb a través de coordinació estructurada i comunicació clara al llarg del cicle del projecte.",
-            links: [
-                { text: 'Visitar Demo Redbridge', url: 'https://redbridge-demo.red.dev/' },
-                { text: 'Visitar red.dev', url: 'https://red.dev' }
-            ]
-        },
-        labels: { role: 'El Meu Rol', responsibilities: 'Responsabilitats Clau', technologies: "Tecnologies i Àrees d'Enfocament", impact: 'Impacte', links: 'Enllaços del Projecte' }
     }
 };
