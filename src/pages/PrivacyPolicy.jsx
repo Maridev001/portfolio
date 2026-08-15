@@ -1,6 +1,8 @@
 import LegalPage from '../components/LegalPage';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function PrivacyPolicy() {
+    const { lang } = useLanguage();
     return (
         <LegalPage title="Privacy Policy" updated="Last updated: May 2026">
             <p>This Privacy Policy explains how Marianna Álvarez ("I", "me") collects, uses, and protects the personal data you provide when using this website, in accordance with the EU General Data Protection Regulation (GDPR) and Spanish data protection law (LOPDGDD).</p>
@@ -18,7 +20,7 @@ export default function PrivacyPolicy() {
                 <li>Company or project name (optional)</li>
                 <li>Your message and operational context</li>
             </ul>
-            <p>I do not collect sensitive personal data, and I do not use tracking technologies beyond those described in the <a href="/cookie-policy">Cookie Policy</a>.</p>
+            <p>I do not collect sensitive personal data, and I do not use tracking technologies beyond those described in the <a href={`/${lang}/cookie-policy`}>Cookie Policy</a>.</p>
 
             <h2>3. Purpose and Legal Basis</h2>
             <p>Your data is used solely to respond to your inquiry and evaluate whether we can work together. The legal basis is your explicit consent when submitting the contact form (Article 6(1)(a) GDPR).</p>

@@ -6,20 +6,18 @@ import { useTheme } from '../context/ThemeContext';
 const HEADER_OFFSET = 70;
 
 const navItems = [
-    { id: 'home', key: 'nav-home', fallback: 'Home' },
-    { id: 'services', key: 'nav-services', fallback: 'Services' },
-    { id: 'process', key: 'nav-process', fallback: 'Process' },
     { id: 'experience', key: 'nav-experience', fallback: 'Experience' },
+    { id: 'services', key: 'nav-services', fallback: 'Services' },
     { id: 'contact', key: 'nav-contact', fallback: 'Contact' },
 ];
 
 export default function Header() {
-    const { t, cycleLang, langFlag } = useLanguage();
+    const { lang, t, cycleLang, langFlag } = useLanguage();
     const { toggleDarkMode } = useTheme();
     const [menuOpen, setMenuOpen] = useState(false);
     const location = useLocation();
     const navigate = useNavigate();
-    const isHome = location.pathname === '/';
+    const isHome = location.pathname === `/${lang}` || location.pathname === `/${lang}/`;
 
     useEffect(() => {
         setMenuOpen(false);
@@ -39,24 +37,27 @@ export default function Header() {
             scrollToSection(id);
         } else {
             e.preventDefault();
-            navigate(`/#${id}`);
+            navigate(`/${lang}#${id}`);
         }
     }
 
     return (
         <header>
             <nav>
-                <Link to="/#home" onClick={(e) => handleNavClick(e, 'home')} className="logo">
+                <Link to={`/${lang}#home`} onClick={(e) => handleNavClick(e, 'home')} className="logo">
                     Marianna <span>Álvarez</span>
                 </Link>
                 <ul className={`nav-links${menuOpen ? ' active' : ''}`} id="navLinks">
                     {navItems.map((item) => (
                         <li key={item.id}>
-                            <a href={`/#${item.id}`} onClick={(e) => handleNavClick(e, item.id)}>
+                            <a href={`/${lang}#${item.id}`} onClick={(e) => handleNavClick(e, item.id)}>
                                 {t(item.key) || item.fallback}
                             </a>
                         </li>
                     ))}
+                    <li>
+                        <Link to={`/${lang}/blog`}>{t('nav-blog') || 'Blog'}</Link>
+                    </li>
                     <li>
                         <a href="https://calendly.com/mariprofessional/" target="_blank" rel="noreferrer" className="mobile-meeting-btn">
                             {t('footer-meeting') || 'Schedule a Meeting'}

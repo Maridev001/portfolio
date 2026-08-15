@@ -11,7 +11,7 @@ export default function AboutMe() {
                 <div className="about-me-photo-wrap">
                     <img
                         src="/Foto profesional.jpg"
-                        alt="Marianna Álvarez, project manager and operations consultant in Barcelona"
+                        alt="Marianna Álvarez, project manager in Barcelona"
                         className="about-me-photo"
                     />
                 </div>

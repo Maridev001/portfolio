@@ -9,6 +9,7 @@ export const translations = {
         'nav-certifications': 'Certifications',
         'nav-services': 'Services',
         'nav-contact': 'Contact',
+        'nav-blog': 'Blog',
 
         // Hero
         'about-badge': 'Solution-Driven',
@@ -216,6 +217,7 @@ export const translations = {
         'nav-certifications': 'Certificaciones',
         'nav-services': 'Servicios',
         'nav-contact': 'Contacto',
+        'nav-blog': 'Blog',
 
         // Hero
         'about-badge': 'Resolutiva',
@@ -423,6 +425,7 @@ export const translations = {
         'nav-certifications': 'Certificacions',
         'nav-services': 'Serveis',
         'nav-contact': 'Contacte',
+        'nav-blog': 'Blog',
 
         // Hero
         'about-badge': 'Resolutiva',

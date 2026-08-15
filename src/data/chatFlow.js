@@ -10,17 +10,17 @@ export const chatFlow = {
     },
 
     services: {
-        bot: "Marianna offers three support packages depending on what your team needs:\n\n• Operational Coordination Support\n• Startup Operations Management\n• Fractional Operations Partner\n\nWant to know more about any of them?",
+        bot: "Marianna offers three support packages depending on what your team needs:\n\n• Building the Foundations (~12 weeks)\n• You're Scaling But Ops Are Breaking (~4 months)\n• Operations Maintenance & Optimization (Ongoing)\n\nWant to know more about any of them?",
         options: [
-            { text: "Operational Coordination Support", next: "service1" },
-            { text: "Startup Operations Management", next: "service2" },
-            { text: "Fractional Operations Partner", next: "service3" },
+            { text: "Building the Foundations", next: "service1" },
+            { text: "You're Scaling But Ops Are Breaking", next: "service2" },
+            { text: "Operations Maintenance & Optimization", next: "service3" },
             { text: "← Back", next: "welcome" }
         ]
     },
 
     service1: {
-        bot: "Operational Coordination Support is the lightest-touch option — ideal for teams that need structure without the overhead.\n\nIncludes: sprint & task tracking, team sync facilitation, communication flow setup, and light documentation.",
+        bot: "Building the Foundations (~12 weeks) is for teams that need structure fast — Marianna builds the systems and habits that keep work moving.\n\nIncludes: task tracking, communication flow, process documentation, and team alignment & training.",
         options: [
             { text: "Book a call to discuss", next: "book" },
             { text: "← See other services", next: "services" },
@@ -29,7 +29,7 @@ export const chatFlow = {
     },
 
     service2: {
-        bot: "Startup Operations Management is full-cycle operational support for growing teams.\n\nIncludes: workflow design & documentation, cross-team coordination, process rollout & adoption, and KPI tracking & reporting.",
+        bot: "You're Scaling But Ops Are Breaking (~4 months) is for growing teams where old processes no longer hold — Marianna redesigns how work flows and aligns the team around it.\n\nIncludes: workflow design, cross-team coordination, process rollout & adoption, and reporting & insights.",
         options: [
             { text: "Book a call to discuss", next: "book" },
             { text: "← See other services", next: "services" },
@@ -38,7 +38,7 @@ export const chatFlow = {
     },
 
     service3: {
-        bot: "The Fractional Operations Partner is an ongoing embedded role for founders who need operational leadership without a full-time hire.\n\nIncludes: strategic process design, team enablement & alignment, operational leadership, and ongoing iteration.",
+        bot: "Operations Maintenance & Optimization (Ongoing) is for teams with systems already in place that need ongoing care — Marianna keeps things running, improving, and adapting as you grow.\n\nIncludes: keeping systems running smoothly, monthly improvements & automation, team training & support, and solving problems as they come.",
         options: [
             { text: "Book a call to discuss", next: "book" },
             { text: "← See other services", next: "services" },

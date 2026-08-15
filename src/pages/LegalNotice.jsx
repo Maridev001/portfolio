@@ -8,7 +8,7 @@ export default function LegalNotice() {
             <h2>1. Owner of the Website</h2>
             <p>
                 <strong>Name:</strong> Marianna Álvarez<br />
-                <strong>Activity:</strong> Project Management and Operations Consulting<br />
+                <strong>Activity:</strong> Project Management<br />
                 <strong>Location:</strong> Barcelona, Spain<br />
                 <strong>Email:</strong> <a href="mailto:mariprofessional@outlook.com">mariprofessional@outlook.com</a><br />
                 <strong>Phone:</strong> <a href="https://wa.me/34674837224" target="_blank" rel="noreferrer">+34 674-837-224</a><br />
@@ -16,7 +16,7 @@ export default function LegalNotice() {
             </p>
 
             <h2>2. Purpose of the Website</h2>
-            <p>This website serves as a professional portfolio and point of contact for potential clients interested in project management and operational consulting services. It is not an e-commerce platform.</p>
+            <p>This website serves as a professional portfolio and point of contact for potential clients interested in project management services. It is not an e-commerce platform.</p>
 
             <h2>3. Intellectual Property</h2>
             <p>All content on this website — including text, images, design, and structure — is the intellectual property of Marianna Álvarez or is used with permission. Reproduction, distribution, or modification of any content without prior written consent is prohibited.</p>

@@ -3,7 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { useModal } from '../context/ModalContext';
 
 export default function Footer() {
-    const { t } = useLanguage();
+    const { lang, t } = useLanguage();
     const { openCert } = useModal();
 
     return (
@@ -30,11 +30,11 @@ export default function Footer() {
                     </div>
                     <p className="footer-copy">{t('footer-copy') || '© 2026 Marianna Álvarez. All rights reserved.'}</p>
                     <div className="footer-legal">
-                        <Link to="/privacy-policy">Privacy Policy</Link>
+                        <Link to={`/${lang}/privacy-policy`}>Privacy Policy</Link>
                         <span className="footer-sep">·</span>
-                        <Link to="/legal-notice">Legal Notice</Link>
+                        <Link to={`/${lang}/legal-notice`}>Legal Notice</Link>
                         <span className="footer-sep">·</span>
-                        <Link to="/cookie-policy">Cookie Policy</Link>
+                        <Link to={`/${lang}/cookie-policy`}>Cookie Policy</Link>
                     </div>
                 </div>
             </div>

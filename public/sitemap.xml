@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mariannaalvarez.com/en/</loc>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/es/</loc>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/ca/</loc>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/en/blog</loc>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/blog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/blog" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/blog" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/es/blog</loc>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/blog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/blog" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/blog" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/ca/blog</loc>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/blog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/blog" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/blog" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/en/privacy-policy</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/privacy-policy" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/es/privacy-policy</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/privacy-policy" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/ca/privacy-policy</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/privacy-policy" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/en/legal-notice</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/legal-notice" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/es/legal-notice</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/legal-notice" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/ca/legal-notice</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/legal-notice" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/en/cookie-policy</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/cookie-policy" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/es/cookie-policy</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/cookie-policy" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/ca/cookie-policy</loc>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/cookie-policy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/cookie-policy" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/en/blog/del-descuido-al-orden</loc>
+    <lastmod>2026-08-15</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/blog/del-descuido-al-orden" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/es/blog/del-descuido-al-orden</loc>
+    <lastmod>2026-08-15</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/blog/del-descuido-al-orden" />
+  </url>
+  <url>
+    <loc>https://mariannaalvarez.com/ca/blog/del-descuido-al-orden</loc>
+    <lastmod>2026-08-15</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariannaalvarez.com/en/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariannaalvarez.com/es/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mariannaalvarez.com/ca/blog/del-descuido-al-orden" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariannaalvarez.com/en/blog/del-descuido-al-orden" />
+  </url>
+</urlset>
