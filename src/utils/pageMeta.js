@@ -4,9 +4,9 @@ const DEFAULT_LANG = 'en';
 
 const DEFAULTS = {
     title: 'Marianna Álvarez — Project Manager',
-    description: 'Freelance Project Manager helping startups and small remote teams get organized. Clear workflows, better communication, sustainable systems. Based in Barcelona, available worldwide.',
-    ogTitle: 'Marianna Álvarez — Freelance Project Manager',
-    ogDescription: 'Helping startups and small remote teams get organized. Clear workflows, better communication, sustainable systems.',
+    description: 'Project Manager (CAPM) with 6 years in tech, for startups and established companies. Clear workflows, managed risks and aligned teams. Barcelona and remote.',
+    ogTitle: 'Marianna Álvarez — Project Manager',
+    ogDescription: 'Project manager for tech teams, from startups to established companies. Clear workflows, managed risks and aligned teams.',
 };
 
 function setMeta(name, content) {

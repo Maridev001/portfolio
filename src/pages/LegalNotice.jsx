@@ -1,4 +1,5 @@
 import LegalPage from '../components/LegalPage';
+import ProtectedEmail from '../components/ProtectedEmail';
 
 export default function LegalNotice() {
     return (
@@ -10,8 +11,7 @@ export default function LegalNotice() {
                 <strong>Name:</strong> Marianna Álvarez<br />
                 <strong>Activity:</strong> Project Management<br />
                 <strong>Location:</strong> Barcelona, Spain<br />
-                <strong>Email:</strong> <a href="mailto:mariprofessional@outlook.com">mariprofessional@outlook.com</a><br />
-                <strong>Phone:</strong> <a href="https://wa.me/34674837224" target="_blank" rel="noreferrer">+34 674-837-224</a><br />
+                <strong>Email:</strong> <ProtectedEmail /><br />
                 <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/majoalfig" target="_blank" rel="noreferrer">LinkedIn</a>
             </p>
 
@@ -29,7 +29,7 @@ export default function LegalNotice() {
             <p>This Legal Notice is governed by Spanish law. Any disputes arising from the use of this website shall be subject to the jurisdiction of the courts of Barcelona, Spain.</p>
 
             <h2>6. Contact</h2>
-            <p>For any questions related to this Legal Notice, please contact me at <a href="mailto:mariprofessional@outlook.com">mariprofessional@outlook.com</a>.</p>
+            <p>For any questions related to this Legal Notice, please contact me at <ProtectedEmail />.</p>
         </LegalPage>
     );
 }

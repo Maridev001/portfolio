@@ -1,8 +1,9 @@
 import LegalPage from '../components/LegalPage';
+import ProtectedEmail from '../components/ProtectedEmail';
 
 export default function CookiePolicy() {
     return (
-        <LegalPage title="Cookie Policy" updated="Last updated: May 2026">
+        <LegalPage title="Cookie Policy" updated="Last updated: December 2026">
             <p>This Cookie Policy explains what cookies are, which ones this website uses, and how you can control them — in accordance with Spanish Law 34/2002 (LSSI-CE) and the EU ePrivacy Directive.</p>
 
             <h2>1. What Are Cookies?</h2>
@@ -39,6 +40,7 @@ export default function CookiePolicy() {
             <p>Both values are stored in your browser's <strong>localStorage</strong>, not as traditional cookies. They are never transmitted to any server and contain no personal data.</p>
 
             <h2>3. Third-Party Services</h2>
+            <p>The contact form is protected by <a href="https://www.hcaptcha.com/privacy" target="_blank" rel="noreferrer">hCaptcha</a> against spam and automated abuse. hCaptcha may store cookies or similar data in your browser when the form loads, strictly to verify that you are a person. These are necessary for the security of the form.</p>
             <p>This website may include a link to <a href="https://calendly.com" target="_blank" rel="noreferrer">Calendly</a> for scheduling meetings. If you visit that service, it operates under its own cookie and privacy policies.</p>
 
             <h2>4. How to Control Cookies</h2>
@@ -55,7 +57,7 @@ export default function CookiePolicy() {
             <p>I may update this Cookie Policy if new functionality is added to the site. The date at the top of this page reflects the most recent revision.</p>
 
             <h2>6. Contact</h2>
-            <p>Questions about this policy? Reach me at <a href="mailto:mariprofessional@outlook.com">mariprofessional@outlook.com</a>.</p>
+            <p>Questions about this policy? Reach me at <ProtectedEmail />.</p>
         </LegalPage>
     );
 }

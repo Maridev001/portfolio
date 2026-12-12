@@ -1,23 +1,31 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
+import HCaptcha from '@hcaptcha/react-hcaptcha';
 import { useLanguage } from '../context/LanguageContext';
 import { useFadeIn } from '../hooks/useFadeIn';
 
 const WEB3FORMS_ACCESS_KEY = '15405423-1cc5-4f31-940b-ea86027a451b';
+// Web3Forms' shared hCaptcha site key: their docs give this one to every free-plan form.
+const WEB3FORMS_HCAPTCHA_SITEKEY = '50b2fe65-b00b-4b9e-ad62-3ba471098be2';
 
 export default function Contact() {
-    const { t } = useLanguage();
+    const { lang, t } = useLanguage();
     const formRef = useFadeIn();
+    const captchaRef = useRef(null);
     const [sending, setSending] = useState(false);
+    const [captchaToken, setCaptchaToken] = useState('');
 
     async function handleSubmit(e) {
         e.preventDefault();
         const form = e.target;
+        if (!captchaToken) {
+            alert(t('alert-captcha'));
+            return;
+        }
         setSending(true);
         try {
-            const response = await fetch(form.action, {
-                method: 'POST',
-                body: new FormData(form),
-            });
+            const body = new FormData(form);
+            body.set('h-captcha-response', captchaToken);
+            const response = await fetch(form.action, { method: 'POST', body });
             const data = await response.json();
             if (data.success) {
                 alert(t('alert-success') || 'Thank you for your message! I will respond soon.');
@@ -25,9 +33,12 @@ export default function Contact() {
             } else {
                 alert(t('alert-error') || 'Something went wrong. Please try again or email me directly.');
             }
-        } catch (error) {
+        } catch {
             alert(t('alert-error') || 'Something went wrong. Please try again or email me directly.');
         }
+        // A token works once: ask for a fresh check before the next message.
+        captchaRef.current?.resetCaptcha();
+        setCaptchaToken('');
         setSending(false);
     }
 
@@ -45,6 +56,15 @@ export default function Contact() {
                     <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />
                     <input type="hidden" name="subject" value="New Intake Form Submission" />
                     <input type="hidden" name="from_name" value="Portfolio Intake Form" />
+                    {/* Honeypot: invisible to people, bots tick it and Web3Forms drops the submission */}
+                    <input
+                        type="checkbox"
+                        name="botcheck"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        aria-hidden="true"
+                        style={{ display: 'none' }}
+                    />
 
                     <div className="form-row">
                         <div className="form-group">
@@ -59,24 +79,18 @@ export default function Contact() {
 
                     <div className="form-group">
                         <label htmlFor="company">{t('form-company-label')}</label>
-                        <input type="text" id="company" name="company" placeholder={t('form-company-placeholder')} />
+                        <input type="text" id="company" name="company" placeholder={t('form-company-placeholder')} required />
                     </div>
 
                     <div className="form-group">
-                        <label htmlFor="support-type">{t('form-support-label')}</label>
-                        <select id="support-type" name="support_type" required defaultValue="">
-                            <option value="" disabled>{t('form-select-option')}</option>
-                            <option value="My team is completely disorganized, I need structure NOW">{t('form-support-op1')}</option>
-                            <option value="We're growing fast but ops are breaking">{t('form-support-op2')}</option>
-                            <option value="I'm the founder/CEO and I'm drowning in operational work">{t('form-support-op3')}</option>
-                            <option value="Not sure yet">{t('form-not-sure')}</option>
-                        </select>
+                        <label htmlFor="message">{t('form-message-label')}</label>
+                        <textarea id="message" name="message" rows="5" placeholder={t('form-message-placeholder')} required></textarea>
                     </div>
 
                     <div className="form-row">
                         <div className="form-group">
                             <label htmlFor="team-size">{t('form-team-label')}</label>
-                            <select id="team-size" name="team_size" defaultValue="">
+                            <select id="team-size" name="team_size" defaultValue="" required>
                                 <option value="" disabled>{t('form-select-short')}</option>
                                 <option value="Solo founder">{t('form-team-op1')}</option>
                                 <option value="2–5 people">{t('form-team-op2')}</option>
@@ -97,10 +111,18 @@ export default function Contact() {
                         </div>
                     </div>
 
-                    <div className="form-group">
-                        <label htmlFor="message">{t('form-message-label')}</label>
-                        <textarea id="message" name="message" rows="5" placeholder={t('form-message-placeholder')} required></textarea>
+                    <div className="form-captcha">
+                        <HCaptcha
+                            ref={captchaRef}
+                            sitekey={WEB3FORMS_HCAPTCHA_SITEKEY}
+                            reCaptchaCompat={false}
+                            languageOverride={lang}
+                            onVerify={setCaptchaToken}
+                            onExpire={() => setCaptchaToken('')}
+                        />
                     </div>
+
+                    <p className="form-note">{t('form-note')}</p>
 
                     <button type="submit" className="submit-button" disabled={sending}>
                         {sending ? 'Sending...' : t('form-submit')}

@@ -12,35 +12,38 @@ export const translations = {
         'nav-blog': 'Blog',
 
         // Hero
-        'about-badge': 'Solution-Driven',
+        'about-badge': "Project Manager",
         'about-hook': 'Where others see obstacles, I find the way through.',
         
-        'about-desc': "I help teams move from chaos to clarity — bringing structure, judgment, and a solutions-first way of working that doesn't stop at the first obstacle.\n\nWith a background in Architecture, UX, product ownership, QA testing, and project management, I work closely with founders and team leads as an operational partner.",
+        'about-desc': "I help teams move from chaos to clarity. I take over the day-to-day running of projects (scope, priorities, stakeholders and risks) so founders and leadership can focus on strategy and vision.\n\nI tailor the approach to each team: agile, predictive or hybrid, whatever delivers the most value. My background in architecture, UX, product ownership and QA helps me connect technical and business teams.",
+        
+        'about-tools-label': "Tools & methods",
 
         // Hero Network (mesh hero)
         'hero-net-problema': 'problem',
         'hero-net-proceso': 'process',
         'hero-net-solucion': 'solution',
-        'hero-net-line1': 'Where others see a problem,',
-        'hero-net-line2': 'I see the',
-        'hero-net-line2-em': 'solution',
-        'hero-net-desc': 'Structure, clarity, and consistency for teams that want to focus on building, not firefighting.',
+        'hero-net-line1': "You lead the vision.",
+        'hero-net-line2': "I keep the project",
+        'hero-net-line2-em': "moving.",
+        'hero-net-desc': "Project manager for tech teams, from startups to established companies. I run the day-to-day, clear blockers and keep an eye on risks, so leadership can focus on where the company is going.",
         'hero-net-cta': "Let's talk",
 
         // Trust strip
-        'trust-item1': '6+ years in startup environments',
-        'trust-item2': 'UX → Product → Operations',
+        'trust-item1': "6 years in tech · 3 as PM",
+        'trust-item2': "UX → Product → Project Management",
         'trust-item3': 'Remote & distributed teams',
-        'trust-item4': 'CAPM Certified · PMI',
+        'trust-item4': "CAPM (PMI) · PMI Barcelona Chapter",
+        'trust-item5': "Open to freelance & full-time roles",
 
         // About
         'about-title': 'About Me',
-        'about-description': 'Operations consultant with 5 years inside the startup world.',
+        'about-description': "Project manager with 6 years in tech, 3 of them as PM.",
         'about-p1': 'I started in UX, moved into product ownership, and found my place in operations — the layer where coordination, clarity, and people skills matter most.',
-        'about-p2': "Five years inside a startup taught me how distributed teams stay aligned: documented workflows, clear communication, and consistent follow-through. That's what I bring to every engagement.",
+        'about-p2': "Six years in tech taught me how distributed teams stay aligned: documented workflows, clear communication, and consistent follow-through.",
         'about-p3': 'CAPM certified (PMI) and Google Project Management trained. I adapt to whatever rhythm fits the team.',
         'stat-years': 'Years of experience',
-        'stat-capm': 'PMI Certified',
+        'stat-capm': "CAPM (PMI)",
 
         // Experience
         'experience-title': 'Experience',
@@ -55,6 +58,12 @@ export const translations = {
         'tag-task': 'Task Management',
         'tag-oversight': 'Remote Teams',
         'view-details': 'View details →',
+        'exp-fr-desc': "Took over day-to-day project management from the CEO so they could focus on the product vision. Coordinated a 10-person multicultural remote team through two years of sprints to the MVP.",
+        'exp-rb-desc': "Led planning, task tracking and risk follow-up for a 10-person distributed blockchain team, handling coordination directly so the CEO only joined the meetings that needed them.",
+        'exp-pmi-title': "PMI Barcelona Chapter · CAPM",
+        'exp-pmi-desc': "Certified Associate in Project Management, active member and volunteer of the PMI Barcelona Chapter.",
+        'tag-volunteer': "Volunteer",
+        'view-short': "View",
 
         // Skills
         'skills-title': 'How I Work',
@@ -86,7 +95,7 @@ export const translations = {
         'cv-title': 'Resume / CV',
         'cv-description': "A closer look at where I've been and what I bring.",
         'cv-card-title': 'View My Resume',
-        'cv-card-desc': 'Five years of startup experience, from UX to product to operations.',
+        'cv-card-desc': "Six years in tech, from UX to product to project management.",
         'cv-view': 'View Resume →',
         'cv-download': 'Download CV ↓',
 
@@ -120,11 +129,6 @@ export const translations = {
         'form-email-label': 'Email',
         'form-company-label': 'Company / Project',
         'form-company-placeholder': 'What are you building?',
-        'form-support-label': 'Which situation is closest to yours?',
-        'form-select-option': 'Select an option',
-        'form-support-op1': 'My team is completely disorganized, I need structure NOW',
-        'form-support-op2': "We're growing fast but ops are breaking",
-        'form-support-op3': "I'm the founder/CEO and I'm drowning in operational work",
         'form-not-sure': 'Not sure yet',
         'form-team-label': 'Team size',
         'form-select-short': 'Select',
@@ -135,6 +139,7 @@ export const translations = {
         'form-budget-op1': 'Under €1k/month',
         'form-message-label': 'What feels most challenging right now?',
         'form-message-placeholder': 'Tell me a bit about your current operational challenges.',
+        'form-note': "This form is for project management projects and job opportunities. I don't reply to SEO, marketing or web development offers.",
 
         // Footer
         'footer-copy': '© 2026 Marianna Álvarez. All rights reserved.',
@@ -142,41 +147,27 @@ export const translations = {
 
         // Services packages
         'services-title': 'Support Packages',
-        'service1-title': 'Building the Foundations',
-        'service1-duration': '~12 weeks',
-        'service1-desc': 'Light-touch coordination for teams that need structure without the overhead. I step in to organize task flow, facilitate syncs, and keep things from slipping.',
-        'service1-item1': 'Sprint & task tracking',
-        'service1-item2': 'Team sync facilitation',
-        'service1-item3': 'Communication flow setup',
-        'service1-item4': 'Light documentation',
-        'service2-title': "You're Scaling But Ops Are Breaking",
-        'service2-duration': '~4 months',
-        'service2-desc': 'Full-cycle operational support for growing teams. I design workflows, build documentation, and coordinate across people and priorities so your team can focus on building.',
-        'service2-item1': 'Workflow design & documentation',
-        'service2-item2': 'Cross-team coordination',
-        'service2-item3': 'Process rollout & adoption',
-        'service2-item4': 'KPI tracking & reporting',
-        'service3-title': 'Operations Maintenance & Optimization',
-        'service3-duration': 'Ongoing',
-        'service3-desc': 'An ongoing embedded partner for founders who need operational leadership without a full-time hire. Strategy, structure, and continuity — for the long haul.',
-        'service3-item1': 'Strategic process design',
-        'service3-item2': 'Team enablement & alignment',
-        'service3-item3': 'Operational leadership',
-        'service3-item4': 'Ongoing iteration & improvement',
-        'service1-cta': 'Explore Support →',
-        'service2-cta': 'Book a Video Call →',
-        'service3-cta': 'Discuss Partnership →',
+        'service1-title': 'Ops Sprint',
+        'service1-duration': '1 month',
+        'service2-title': 'Building the Foundations',
+        'service2-duration': '3 months',
+        'service3-title': 'Fractional Project Manager',
+        'service3-duration': 'Ongoing · monthly',
 
         // Process
         'process-title': 'How We Work Together',
-        'process-step1-title': 'Discovery Call',
+        'process-step1-title': "Discovery Call",
+        'process-step1-pkg': "Where things stand",
         'process-step1-desc': "We talk about where things stand, what's creating friction, and what structure would actually help your team.",
-        'process-step2-title': 'Operational Assessment',
-        'process-step2-desc': 'I map your workflows, communication patterns, and task ownership to find the gaps and the quick wins.',
-        'process-step3-title': 'Workflow & Team Alignment',
-        'process-step3-desc': 'I work alongside your team — building structure, documenting processes, and coordinating across priorities.',
-        'process-step4-title': 'Ongoing Support',
-        'process-step4-desc': 'We iterate as the team grows. Operations improve. Chaos shrinks.',
+        'process-step2-title': "Diagnose",
+        'process-step2-pkg': "Ops Sprint · 1 month",
+        'process-step2-desc': "In four weeks I map workflows, ownership and risks, set up the essentials and hand over a roadmap.",
+        'process-step3-title': "Build",
+        'process-step3-pkg': "Building the Foundations · 3 months",
+        'process-step3-desc': "I design the workflows, documentation and team rhythms, and stay until they become habit.",
+        'process-step4-title': "Lead",
+        'process-step4-pkg': "Fractional PM · ongoing",
+        'process-step4-desc': "I stay embedded as your project manager, leading delivery while you lead the vision.",
         'process-cta-btn': 'Book a Video Call',
 
         // Values
@@ -196,7 +187,7 @@ export const translations = {
 
         // Final CTA
         'cta-final-title': 'Ready to bring more clarity to how you work?',
-        'cta-final-desc': "Whether you're a startup, a small business, a freelancer, or an individual — let's find out how I can help you run with less friction and more focus.",
+        'cta-final-desc': "Whether you're a startup, a growing business or an established company looking for a project manager, let's talk about how I can help your team work with less friction and more focus.",
         'cta-final-btn': 'Book a Video Call',
 
         // Nav
@@ -204,7 +195,8 @@ export const translations = {
 
         // Alert messages
         'alert-success': 'Thank you for your message! I will respond soon.',
-        'alert-error': 'Something went wrong. Please try again or email me directly.'
+        'alert-error': "Something went wrong. Please try again or reach me on LinkedIn.",
+        'alert-captcha': "Please complete the captcha before sending."
     },
 
     es: {
@@ -220,35 +212,38 @@ export const translations = {
         'nav-blog': 'Blog',
 
         // Hero
-        'about-badge': 'Resolutiva',
+        'about-badge': "Project Manager",
         'about-hook': 'Donde otros ven obstáculos, yo encuentro el camino.',
         
-        'about-desc': 'Ayudo a equipos a pasar del caos a la claridad — aportando estructura, criterio y una forma resolutiva de trabajar que no se detiene ante el primer obstáculo.\n\nCon experiencia en Arquitectura, UX, product ownership, QA testing y gestión de proyectos, trabajo codo a codo con fundadores y responsables de equipo como socia operativa.',
+        'about-desc': "Ayudo a equipos a pasar del caos a la claridad. Me encargo del día a día de los proyectos (alcance, prioridades, stakeholders y riesgos) para que los fundadores y la dirección se centren en la estrategia y la visión.\n\nAdapto el enfoque a cada equipo: ágil, predictivo o híbrido, lo que aporte más valor. Mi experiencia en arquitectura, UX, product ownership y QA me ayuda a conectar los equipos técnicos con negocio.",
+        
+        'about-tools-label': "Herramientas y métodos",
 
         // Hero Network (mesh hero)
         'hero-net-problema': 'problema',
         'hero-net-proceso': 'proceso',
         'hero-net-solucion': 'solución',
-        'hero-net-line1': 'Donde otros ven un problema,',
-        'hero-net-line2': 'yo veo la',
-        'hero-net-line2-em': 'solución',
-        'hero-net-desc': 'Estructura, claridad y consistencia para equipos que quieren enfocarse en construir, no en apagar incendios.',
+        'hero-net-line1': "Tú lideras la visión.",
+        'hero-net-line2': "Yo mantengo el proyecto",
+        'hero-net-line2-em': "en marcha.",
+        'hero-net-desc': "Project manager para equipos tech, de startups a empresas consolidadas. Llevo el día a día, resuelvo bloqueos y anticipo riesgos, para que la dirección se centre en hacia dónde va la empresa.",
         'hero-net-cta': 'Reservemos una llamada',
 
         // Trust strip
-        'trust-item1': '+6 años en entornos startup',
-        'trust-item2': 'UX → Producto → Operaciones',
+        'trust-item1': "6 años en tech · 3 como PM",
+        'trust-item2': "UX → Producto → Gestión de Proyectos",
         'trust-item3': 'Equipos remotos y distribuidos',
-        'trust-item4': 'Certificada CAPM · PMI',
+        'trust-item4': "CAPM (PMI) · PMI Barcelona Chapter",
+        'trust-item5': "Abierta a freelance y a puestos en plantilla",
 
         // About
         'about-title': 'Sobre Mí',
-        'about-description': 'Consultora de operaciones con 5 años dentro del mundo startup.',
+        'about-description': "Project manager con 6 años en tech, 3 de ellos como PM.",
         'about-p1': 'Empecé en UX, pasé al product ownership y encontré mi lugar en las operaciones — la capa donde la coordinación, la claridad y las habilidades interpersonales más importan.',
-        'about-p2': 'Cinco años dentro de una startup me enseñaron cómo mantener equipos distribuidos alineados: flujos documentados, comunicación clara y seguimiento constante. Eso es lo que aporto a cada proyecto.',
+        'about-p2': "Seis años en tech me enseñaron cómo mantener equipos distribuidos alineados: flujos documentados, comunicación clara y seguimiento constante.",
         'about-p3': 'Certificada CAPM (PMI) y Google Project Management. Me adapto al ritmo que mejor encaje con el equipo.',
         'stat-years': 'Años de experiencia',
-        'stat-capm': 'Certificada PMI',
+        'stat-capm': "CAPM (PMI)",
 
         // Experience
         'experience-title': 'Experiencia',
@@ -263,6 +258,12 @@ export const translations = {
         'tag-task': 'Gestión de Tareas',
         'tag-oversight': 'Equipos Remotos',
         'view-details': 'Ver detalles →',
+        'exp-fr-desc': "Asumí la gestión diaria del proyecto que llevaba el CEO, para que pudiera centrarse en la visión del producto. Coordiné un equipo remoto y multicultural de 10 personas durante dos años de sprints hasta el MVP.",
+        'exp-rb-desc': "Lideré la planificación, el seguimiento de tareas y de riesgos de un equipo blockchain distribuido de 10 personas, coordinando directamente para que el CEO solo entrara en las reuniones necesarias.",
+        'exp-pmi-title': "PMI Barcelona Chapter · CAPM",
+        'exp-pmi-desc': "Certified Associate in Project Management, miembro activa y voluntaria del PMI Barcelona Chapter.",
+        'tag-volunteer': "Voluntariado",
+        'view-short': "Ver",
 
         // Skills
         'skills-title': 'Cómo Trabajo',
@@ -294,7 +295,7 @@ export const translations = {
         'cv-title': 'Currículum / CV',
         'cv-description': 'Una mirada más cercana a mi trayectoria y lo que puedo aportar.',
         'cv-card-title': 'Ver Mi Currículum',
-        'cv-card-desc': 'Cinco años de experiencia en startups, de UX a producto a operaciones.',
+        'cv-card-desc': "Seis años en tech, de UX a producto y a gestión de proyectos.",
         'cv-view': 'Ver Currículum →',
         'cv-download': 'Descargar CV ↓',
 
@@ -328,11 +329,6 @@ export const translations = {
         'form-email-label': 'Correo electrónico',
         'form-company-label': 'Empresa / Proyecto',
         'form-company-placeholder': '¿Qué estás construyendo?',
-        'form-support-label': '¿Cuál situación se parece más a la tuya?',
-        'form-select-option': 'Selecciona una opción',
-        'form-support-op1': 'Mi equipo está completamente desorganizado, necesito estructura YA',
-        'form-support-op2': 'Estamos creciendo rápido pero las operaciones se están rompiendo',
-        'form-support-op3': 'Soy fundador/a o CEO y estoy ahogado/a en trabajo operativo',
         'form-not-sure': 'Aún no lo sé',
         'form-team-label': 'Tamaño del equipo',
         'form-select-short': 'Selecciona',
@@ -343,6 +339,7 @@ export const translations = {
         'form-budget-op1': 'Menos de €1k/mes',
         'form-message-label': '¿Qué es lo más desafiante ahora mismo?',
         'form-message-placeholder': 'Cuéntame un poco sobre tus retos operativos actuales.',
+        'form-note': "Este formulario es para proyectos y oportunidades de project management. No respondo a ofertas de SEO, marketing o desarrollo web.",
 
         // Footer
         'footer-copy': '© 2026 Marianna Álvarez. Todos los derechos reservados.',
@@ -350,41 +347,27 @@ export const translations = {
 
         // Services packages
         'services-title': 'Paquetes de Apoyo',
-        'service1-title': 'Construyendo las Bases',
-        'service1-duration': '~12 semanas',
-        'service1-desc': 'Coordinación ligera para equipos que necesitan estructura sin complejidad. Me encargo de organizar el flujo de tareas, facilitar sincronizaciones y evitar que las cosas se pierdan.',
-        'service1-item1': 'Seguimiento de sprints y tareas',
-        'service1-item2': 'Facilitación de sincronizaciones',
-        'service1-item3': 'Configuración de flujos de comunicación',
-        'service1-item4': 'Documentación básica',
-        'service2-title': 'Estás Creciendo Pero las Operaciones Se Rompen',
-        'service2-duration': '~4 meses',
-        'service2-desc': 'Apoyo operativo completo para equipos en crecimiento. Diseño flujos de trabajo, construyo documentación y coordino personas y prioridades.',
-        'service2-item1': 'Diseño de flujos y documentación',
-        'service2-item2': 'Coordinación entre equipos',
-        'service2-item3': 'Implementación y adopción de procesos',
-        'service2-item4': 'Seguimiento de KPIs e informes',
-        'service3-title': 'Mantenimiento y Optimización de Operaciones',
-        'service3-duration': 'Continuo',
-        'service3-desc': 'Un apoyo estratégico continuo para fundadores que necesitan liderazgo operativo sin contratar a tiempo completo. Estrategia, estructura y continuidad.',
-        'service3-item1': 'Diseño estratégico de procesos',
-        'service3-item2': 'Capacitación y alineación del equipo',
-        'service3-item3': 'Liderazgo operativo',
-        'service3-item4': 'Mejora continua e iteración',
-        'service1-cta': 'Explorar Soporte →',
-        'service2-cta': 'Reservar una Llamada →',
-        'service3-cta': 'Hablar de Partnership →',
+        'service1-title': 'Sprint Operativo',
+        'service1-duration': '1 mes',
+        'service2-title': 'Construyendo las Bases',
+        'service2-duration': '3 meses',
+        'service3-title': 'Project Manager Fraccional',
+        'service3-duration': 'Continuo · mensual',
 
         // Process
         'process-title': 'Cómo Trabajamos Juntos',
-        'process-step1-title': 'Llamada de Descubrimiento',
+        'process-step1-title': "Llamada inicial",
+        'process-step1-pkg': "Dónde estáis hoy",
         'process-step1-desc': 'Hablamos sobre el estado actual del equipo, qué genera fricción y qué estructura realmente ayudaría.',
-        'process-step2-title': 'Evaluación Operativa',
-        'process-step2-desc': 'Mapeo tus flujos de trabajo, patrones de comunicación y responsabilidades para encontrar brechas y victorias rápidas.',
-        'process-step3-title': 'Alineación de Flujos y Equipo',
-        'process-step3-desc': 'Trabajo junto a tu equipo — construyendo estructura, documentando procesos y coordinando entre prioridades.',
-        'process-step4-title': 'Apoyo Continuo',
-        'process-step4-desc': 'Iteramos conforme el equipo crece. Las operaciones mejoran. El caos disminuye.',
+        'process-step2-title': "Diagnóstico",
+        'process-step2-pkg': "Sprint Operativo · 1 mes",
+        'process-step2-desc': "En cuatro semanas mapeo flujos, responsables y riesgos, pongo en marcha lo esencial y entrego una hoja de ruta.",
+        'process-step3-title': "Construcción",
+        'process-step3-pkg': "Construyendo las Bases · 3 meses",
+        'process-step3-desc': "Diseño los flujos, la documentación y los ritmos del equipo, y me quedo hasta que se convierten en hábito.",
+        'process-step4-title': "Acompañamiento",
+        'process-step4-pkg': "PM Fraccional · continuo",
+        'process-step4-desc': "Sigo integrada como tu project manager, liderando la entrega mientras tú lideras la visión.",
         'process-cta-btn': 'Reservar una Llamada de Descubrimiento',
 
         // Values
@@ -404,7 +387,7 @@ export const translations = {
 
         // Final CTA
         'cta-final-title': '¿Listo para trabajar con más claridad?',
-        'cta-final-desc': 'Tanto si eres una startup, una pequeña empresa, autónomo o particular — encontremos cómo puedo ayudarte a trabajar con menos fricción y más foco.',
+        'cta-final-desc': "Tanto si eres una startup, una empresa en crecimiento o una compañía consolidada que busca project manager, hablemos de cómo puedo ayudar a tu equipo a trabajar con menos fricción y más foco.",
         'cta-final-btn': 'Reservar una Llamada de Descubrimiento',
 
         // Nav
@@ -412,7 +395,8 @@ export const translations = {
 
         // Alert messages
         'alert-success': '¡Gracias por tu mensaje! Responderé pronto.',
-        'alert-error': 'Algo salió mal. Por favor intenta de nuevo o escríbeme directamente.'
+        'alert-error': "Algo salió mal. Inténtalo de nuevo o escríbeme por LinkedIn.",
+        'alert-captcha': "Completa el captcha antes de enviar."
     },
 
     ca: {
@@ -428,35 +412,38 @@ export const translations = {
         'nav-blog': 'Blog',
 
         // Hero
-        'about-badge': 'Resolutiva',
+        'about-badge': "Project Manager",
         'about-hook': 'On altres hi veuen obstacles, jo hi trobo el camí.',
         
-        'about-desc': "Ajudo equips a passar del caos a la claredat — aportant estructura, criteri i una manera de treballar resolutiva que no s'atura davant el primer obstacle.\n\nAmb experiència en Arquitectura, UX, product ownership, QA testing i gestió de projectes, treballo colze a colze amb fundadors i responsables d'equip com a sòcia operativa.",
+        'about-desc': "Ajudo equips a passar del caos a la claredat. M'encarrego del dia a dia dels projectes (abast, prioritats, stakeholders i riscos) perquè els fundadors i la direcció es centrin en l'estratègia i la visió.\n\nAdapto l'enfocament a cada equip: àgil, predictiu o híbrid, el que aporti més valor. La meva experiència en arquitectura, UX, product ownership i QA m'ajuda a connectar els equips tècnics amb negoci.",
+        
+        'about-tools-label': "Eines i mètodes",
 
         // Hero Network (mesh hero)
         'hero-net-problema': 'problema',
         'hero-net-proceso': 'procés',
         'hero-net-solucion': 'solució',
-        'hero-net-line1': 'On altres hi veuen un problema,',
-        'hero-net-line2': 'jo hi veig la',
-        'hero-net-line2-em': 'solució',
-        'hero-net-desc': "Estructura, claredat i consistència per a equips que volen centrar-se a construir, no a apagar incendis.",
+        'hero-net-line1': "Tu lideres la visió.",
+        'hero-net-line2': "Jo mantinc el projecte",
+        'hero-net-line2-em': "en marxa.",
+        'hero-net-desc': "Project manager per a equips tech, de startups a empreses consolidades. Porto el dia a dia, resolc bloquejos i anticipo riscos, perquè la direcció es centri en cap on va l'empresa.",
         'hero-net-cta': 'Reservem una trucada',
 
         // Trust strip
-        'trust-item1': '+6 anys en entorns startup',
-        'trust-item2': 'UX → Producte → Operacions',
+        'trust-item1': "6 anys en tech · 3 com a PM",
+        'trust-item2': "UX → Producte → Gestió de Projectes",
         'trust-item3': 'Equips remots i distribuïts',
-        'trust-item4': 'Certificada CAPM · PMI',
+        'trust-item4': "CAPM (PMI) · PMI Barcelona Chapter",
+        'trust-item5': "Oberta a freelance i a llocs en plantilla",
 
         // About
         'about-title': 'Sobre Mi',
-        'about-description': "Consultora d'operacions amb 5 anys dins del món startup.",
+        'about-description': "Project manager amb 6 anys en tech, 3 d'ells com a PM.",
         'about-p1': "Vaig començar en UX, vaig passar al product ownership i vaig trobar el meu lloc en les operacions — la capa on la coordinació, la claredat i les habilitats interpersonals més importen.",
-        'about-p2': "Cinc anys dins d'una startup em van ensenyar com mantenir equips distribuïts alineats: fluxos documentats, comunicació clara i seguiment constant. Això és el que aporto a cada projecte.",
+        'about-p2': "Sis anys en tech em van ensenyar com mantenir equips distribuïts alineats: fluxos documentats, comunicació clara i seguiment constant.",
         'about-p3': "Certificada CAPM (PMI) i Google Project Management. M'adapto al ritme que millor encaixi amb l'equip.",
         'stat-years': "Anys d'experiència",
-        'stat-capm': 'Certificada PMI',
+        'stat-capm': "CAPM (PMI)",
 
         // Experience
         'experience-title': "Experiència",
@@ -471,6 +458,12 @@ export const translations = {
         'tag-task': 'Gestió de Tasques',
         'tag-oversight': 'Equips Remots',
         'view-details': 'Veure detalls →',
+        'exp-fr-desc': "Vaig assumir la gestió diària del projecte que portava el CEO, perquè es pogués centrar en la visió del producte. Vaig coordinar un equip remot i multicultural de 10 persones durant dos anys d'sprints fins al MVP.",
+        'exp-rb-desc': "Vaig liderar la planificació, el seguiment de tasques i de riscos d'un equip blockchain distribuït de 10 persones, coordinant directament perquè el CEO només entrés a les reunions necessàries.",
+        'exp-pmi-title': "PMI Barcelona Chapter · CAPM",
+        'exp-pmi-desc': "Certified Associate in Project Management, membre activa i voluntària del PMI Barcelona Chapter.",
+        'tag-volunteer': "Voluntariat",
+        'view-short': "Veure",
 
         // Skills
         'skills-title': 'Com Treballo',
@@ -502,7 +495,7 @@ export const translations = {
         'cv-title': 'Currículum / CV',
         'cv-description': 'Una mirada més propera a la meva trajectòria i el que puc aportar.',
         'cv-card-title': 'Veure el Meu Currículum',
-        'cv-card-desc': "Cinc anys d'experiència en startups, de UX a producte a operacions.",
+        'cv-card-desc': "Sis anys en tech, de UX a producte i a gestió de projectes.",
         'cv-view': 'Veure Currículum →',
         'cv-download': 'Descarregar CV ↓',
 
@@ -536,11 +529,6 @@ export const translations = {
         'form-email-label': 'Correu electrònic',
         'form-company-label': 'Empresa / Projecte',
         'form-company-placeholder': "Què estàs construint?",
-        'form-support-label': 'Quina situació s\'assembla més a la teva?',
-        'form-select-option': 'Selecciona una opció',
-        'form-support-op1': 'El meu equip està completament desorganitzat, necessito estructura JA',
-        'form-support-op2': "Estem creixent ràpid però les operacions s'estan trencant",
-        'form-support-op3': 'Sóc fundador/a o CEO i estic ofegat/da en feina operativa',
         'form-not-sure': 'Encara no ho sé',
         'form-team-label': "Mida de l'equip",
         'form-select-short': 'Selecciona',
@@ -551,6 +539,7 @@ export const translations = {
         'form-budget-op1': "Menys d'€1k/mes",
         'form-message-label': 'Què et sembla més desafiant ara mateix?',
         'form-message-placeholder': "Explica'm una mica els teus reptes operatius actuals.",
+        'form-note': "Aquest formulari és per a projectes i oportunitats de project management. No responc a ofertes de SEO, màrqueting o desenvolupament web.",
 
         // Footer
         'footer-copy': '© 2026 Marianna Álvarez. Tots els drets reservats.',
@@ -558,41 +547,27 @@ export const translations = {
 
         // Services packages
         'services-title': 'Paquets de Suport',
-        'service1-title': 'Construint les Bases',
-        'service1-duration': '~12 setmanes',
-        'service1-desc': "Coordinació lleugera per a equips que necessiten estructura sense la complexitat. M'encarrego d'organitzar el flux de tasques, facilitar sincronitzacions i evitar que les coses es perdin.",
-        'service1-item1': 'Seguiment de sprints i tasques',
-        'service1-item2': 'Facilitació de sincronitzacions',
-        'service1-item3': 'Configuració de fluxos de comunicació',
-        'service1-item4': 'Documentació bàsica',
-        'service2-title': 'Estàs Creixent Però les Operacions Es Trenquen',
-        'service2-duration': '~4 mesos',
-        'service2-desc': "Suport operatiu complet per a equips en creixement. Dissenyo fluxos de treball, construeixo documentació i coordino persones i prioritats.",
-        'service2-item1': 'Disseny de fluxos i documentació',
-        'service2-item2': "Coordinació entre equips",
-        'service2-item3': "Implementació i adopció de processos",
-        'service2-item4': "Seguiment de KPIs i informes",
-        'service3-title': "Manteniment i Optimització d'Operacions",
-        'service3-duration': 'Continu',
-        'service3-desc': "Un suport estratègic continu per a fundadors que necessiten lideratge operatiu sense contractar a temps complet. Estratègia, estructura i continuïtat.",
-        'service3-item1': 'Disseny estratègic de processos',
-        'service3-item2': "Capacitació i alineació de l'equip",
-        'service3-item3': 'Lideratge operatiu',
-        'service3-item4': 'Millora contínua i iteració',
-        'service1-cta': 'Explorar Suport →',
-        'service2-cta': 'Reservar una Trucada →',
-        'service3-cta': 'Parlar de Partnership →',
+        'service1-title': 'Sprint Operatiu',
+        'service1-duration': '1 mes',
+        'service2-title': 'Construint les Bases',
+        'service2-duration': '3 mesos',
+        'service3-title': 'Project Manager Fraccional',
+        'service3-duration': 'Continu · mensual',
 
         // Process
         'process-title': 'Com Treballem Junts',
-        'process-step1-title': 'Trucada de Descoberta',
+        'process-step1-title': "Trucada inicial",
+        'process-step1-pkg': "On sou avui",
         'process-step1-desc': "Parlem sobre l'estat actual de l'equip, què genera fricció i quina estructura realment ajudaria.",
-        'process-step2-title': 'Avaluació Operativa',
-        'process-step2-desc': "Mapeig els teus fluxos de treball, patrons de comunicació i responsabilitats per trobar les bretxes i les victòries ràpides.",
-        'process-step3-title': "Alineació de Fluxos i Equip",
-        'process-step3-desc': "Treballo al costat del teu equip — construint estructura, documentant processos i coordinant entre prioritats.",
-        'process-step4-title': 'Suport Continu',
-        'process-step4-desc': "Iterem mentre l'equip creix. Les operacions milloren. El caos disminueix.",
+        'process-step2-title': "Diagnòstic",
+        'process-step2-pkg': "Sprint Operatiu · 1 mes",
+        'process-step2-desc': "En quatre setmanes mapejo fluxos, responsables i riscos, poso en marxa l'essencial i lliuro un full de ruta.",
+        'process-step3-title': "Construcció",
+        'process-step3-pkg': "Construint les Bases · 3 mesos",
+        'process-step3-desc': "Dissenyo els fluxos, la documentació i els ritmes de l'equip, i em quedo fins que es converteixen en hàbit.",
+        'process-step4-title': "Acompanyament",
+        'process-step4-pkg': "PM Fraccional · continu",
+        'process-step4-desc': "Continuo integrada com la teva project manager, liderant el lliurament mentre tu lideres la visió.",
         'process-cta-btn': 'Reservar una Trucada de Descoberta',
 
         // Values
@@ -612,7 +587,7 @@ export const translations = {
 
         // Final CTA
         'cta-final-title': 'Preparat per treballar amb més claredat?',
-        'cta-final-desc': "Tant si ets una startup, una petita empresa, autònom o particular — trobem com puc ajudar-te a treballar amb menys fricció i més focus.",
+        'cta-final-desc': "Tant si ets una startup, una empresa en creixement o una companyia consolidada que busca project manager, parlem de com puc ajudar el teu equip a treballar amb menys fricció i més focus.",
         'cta-final-btn': 'Reservar una Trucada de Descoberta',
 
         // Nav
@@ -620,6 +595,7 @@ export const translations = {
 
         // Alert messages
         'alert-success': 'Gràcies pel teu missatge! Respondré aviat.',
-        'alert-error': "Alguna cosa ha anat malament. Si us plau, torna-ho a intentar o escriu-me directament."
+        'alert-error': "Alguna cosa ha anat malament. Torna-ho a intentar o escriu-me per LinkedIn.",
+        'alert-captcha': "Completa el captcha abans d'enviar."
     }
 };

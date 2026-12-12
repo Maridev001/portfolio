@@ -47,20 +47,20 @@ export default function Services() {
                 <ServiceCard
                     onClick={() => openService('service1')}
                     icon={icon1}
-                    title={t('service1-title') || 'Building the Foundations'}
-                    duration={t('service1-duration') || '~12 weeks'}
+                    title={t('service1-title') || 'Ops Sprint'}
+                    duration={t('service1-duration') || '1 month'}
                 />
                 <ServiceCard
                     onClick={() => openService('service2')}
                     icon={icon2}
-                    title={t('service2-title') || "You're Scaling But Ops Are Breaking"}
-                    duration={t('service2-duration') || '~4 months'}
+                    title={t('service2-title') || 'Building the Foundations'}
+                    duration={t('service2-duration') || '3 months'}
                 />
                 <ServiceCard
                     onClick={() => openService('service3')}
                     icon={icon3}
-                    title={t('service3-title') || 'Operations Maintenance & Optimization'}
-                    duration={t('service3-duration') || 'Ongoing'}
+                    title={t('service3-title') || 'Fractional Project Manager'}
+                    duration={t('service3-duration') || 'Ongoing · monthly'}
                 />
             </div>
         </section>

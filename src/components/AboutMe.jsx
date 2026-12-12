@@ -1,6 +1,8 @@
 import { useLanguage } from '../context/LanguageContext';
 import { useFadeIn } from '../hooks/useFadeIn';
 
+const TOOLS = ['Agile & Scrum', 'Kanban', 'Gantt', 'Notion', 'Asana', 'Odoo', 'Google Workspace', 'GitHub', 'GitLab'];
+
 export default function AboutMe() {
     const { t } = useLanguage();
     const cardRef = useFadeIn();
@@ -24,7 +26,11 @@ export default function AboutMe() {
                         <span className="about-me-stat">{t('trust-item1')}</span>
                         <span className="about-me-stat">{t('trust-item2')}</span>
                         <span className="about-me-stat">{t('trust-item4')}</span>
+                        <span className="about-me-stat about-me-stat-open">{t('trust-item5')}</span>
                     </div>
+                    <p className="about-me-tools">
+                        <span className="about-me-tools-label">{t('about-tools-label')}:</span> {TOOLS.join(' · ')}
+                    </p>
                 </div>
             </div>
         </section>

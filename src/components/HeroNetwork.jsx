@@ -107,21 +107,62 @@ function buildMesh(width, height, textRect) {
     const nodes = columns.flat().map((n) => ({ ...n, r: 4 + rand() * 1.5, delay: 0.1 + rand() * 0.6 }));
     const edgesWithDelay = edges.map((e) => ({ ...e, delay: 0.2 + rand() * 0.9 }));
 
-    const clampLabelY = (y) => Math.min(y, height - 6);
-    const startNode = route[0];
-    const midNode = route[Math.floor(route.length / 2)];
     const endNode = route[route.length - 1];
-    const labelPositions = {
-        problema: { x: startNode.x, y: clampLabelY(startNode.y + 28), anchor: 'start' },
-        proceso: { x: Math.min(width - PAD, Math.max(PAD, midNode.x)), y: clampLabelY(midNode.y + 28), anchor: 'middle' },
-        solucion: { x: endNode.x, y: clampLabelY(endNode.y + 40), anchor: 'end', accent: true },
-    };
 
     const routeD = 'M' + route.map((n) => n.x + ',' + n.y).join(' L');
     const ballDur = route.length * 0.85;
     const ballBegin = 1.0 + route.length * 0.25 + 0.6;
 
-    return { nodes, edges: edgesWithDelay, route, endNode, labelPositions, routeD, ballDur, ballBegin };
+    return { nodes, edges: edgesWithDelay, route, endNode, routeD, ballDur, ballBegin, width, height, textRect };
+}
+
+function rectsOverlap(a, b) {
+    return a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
+}
+
+// Places a label next to its node, trying several spots and keeping the one
+// that doesn't touch the highlighted route, the text card or another label.
+// On narrow screens the route zigzags tightly, so a fixed offset would let the
+// line run straight through the words.
+function placeLabel(node, text, { gap, prefs, fontSize, mesh, placed }) {
+    const w = text.length * fontSize * 0.64;
+    const h = fontSize;
+    const edge = 4;
+    const spots = {
+        below: { cx: node.x, top: node.y + gap },
+        above: { cx: node.x, top: node.y - gap - h },
+        belowLeft: { x1: node.x, top: node.y + gap },
+        belowRight: { x0: node.x, top: node.y + gap },
+        aboveLeft: { x1: node.x, top: node.y - gap - h },
+        aboveRight: { x0: node.x, top: node.y - gap - h },
+        left: { x1: node.x - gap, top: node.y - h / 2 },
+        right: { x0: node.x + gap, top: node.y - h / 2 },
+    };
+    const segments = mesh.route.slice(0, -1).map((a, i) => [a, mesh.route[i + 1]]);
+
+    let best = null;
+    prefs.forEach((name, order) => {
+        const spot = spots[name];
+        let x0 = spot.cx !== undefined ? spot.cx - w / 2 : spot.x0 !== undefined ? spot.x0 : spot.x1 - w;
+        x0 = Math.min(Math.max(x0, edge), mesh.width - edge - w);
+        const box = { x0, x1: x0 + w, y0: spot.top, y1: spot.top + h };
+        if (box.y0 < edge || box.y1 > mesh.height - edge) return;
+
+        const padded = { x0: box.x0 - 3, x1: box.x1 + 3, y0: box.y0 - 3, y1: box.y1 + 3 };
+        let score = order;
+        segments.forEach(([a, b]) => { if (segIntersectsRect(a, b, padded)) score += 100; });
+        if (mesh.textRect && rectsOverlap(padded, mesh.textRect)) score += 100;
+        placed.forEach((other) => { if (rectsOverlap(padded, other)) score += 100; });
+        if (!best || score < best.score) best = { score, box };
+    });
+
+    if (!best) {
+        const x0 = Math.min(Math.max(node.x - w / 2, edge), mesh.width - edge - w);
+        best = { box: { x0, x1: x0 + w, y0: node.y + gap, y1: node.y + gap + h } };
+    }
+    placed.push(best.box);
+    // Text is drawn from its left edge; the baseline sits a little above the box bottom.
+    return { x: best.box.x0, y: best.box.y1 - fontSize * 0.15, anchor: 'start' };
 }
 
 export default function HeroNetwork() {
@@ -159,11 +200,22 @@ export default function HeroNetwork() {
         return () => observer.disconnect();
     }, []);
 
-    const labels = mesh ? [
-        { key: 'problema', text: t('hero-net-problema'), ...mesh.labelPositions.problema },
-        { key: 'proceso', text: t('hero-net-proceso'), ...mesh.labelPositions.proceso },
-        { key: 'solucion', text: t('hero-net-solucion'), ...mesh.labelPositions.solucion },
-    ] : [];
+    let labels = [];
+    if (mesh) {
+        const fontSize = mesh.width <= 640 ? 11 : 14;
+        const placed = [];
+        const route = mesh.route;
+        const common = { fontSize, mesh, placed };
+        const all = ['below', 'above', 'belowRight', 'belowLeft', 'aboveRight', 'aboveLeft', 'right', 'left'];
+        labels = [
+            { key: 'problema', text: t('hero-net-problema'), node: route[0], gap: 14,
+              prefs: ['below', 'belowRight', 'above', 'aboveRight', 'right', ...all] },
+            { key: 'proceso', text: t('hero-net-proceso'), node: route[Math.floor(route.length / 2)], gap: 14,
+              prefs: all },
+            { key: 'solucion', text: t('hero-net-solucion'), node: route[route.length - 1], gap: 22, accent: true,
+              prefs: ['below', 'belowLeft', 'left', 'above', 'aboveLeft', ...all] },
+        ].map((l) => ({ ...l, ...placeLabel(l.node, l.text, { ...common, gap: l.gap, prefs: l.prefs }) }));
+    }
 
     return (
         <section className="hero-network" id="home" ref={heroRef}>
