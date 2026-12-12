@@ -101,9 +101,9 @@ export const serviceData = {
             ca: "Un inici curt i àgil per a equips que volen veure resultats ràpid. En quatre setmanes analitzo com flueix realment la feina, poso en marxa l'essencial i et deixo un pla clar dels següents passos."
         },
         items: {
-            en: ['Diagnosis of workflows & bottlenecks', 'Task board & priorities set up', 'Core team rituals (planning, weekly sync, retro)', 'Roadmap with next steps'],
-            es: ['Diagnóstico de flujos y cuellos de botella', 'Tablero de tareas y prioridades', 'Rituales básicos del equipo (planificación, sync semanal, retro)', 'Hoja de ruta con los siguientes pasos'],
-            ca: ['Diagnòstic de fluxos i colls d\'ampolla', 'Tauler de tasques i prioritats', "Rituals bàsics de l'equip (planificació, sync setmanal, retro)", 'Full de ruta amb els següents passos']
+            en: ['Diagnosis of workflows & bottlenecks', 'Task board & priorities set up', 'Roadmap with next steps'],
+            es: ['Diagnóstico de flujos y cuellos de botella', 'Tablero de tareas y prioridades', 'Hoja de ruta con los siguientes pasos'],
+            ca: ['Diagnòstic de fluxos i colls d\'ampolla', 'Tauler de tasques i prioritats', 'Full de ruta amb els següents passos']
         },
         cta: { text: { en: 'Book a call', es: 'Reservar una llamada', ca: 'Reservar una trucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
     },
@@ -116,9 +116,9 @@ export const serviceData = {
             ca: "Per a equips preparats per construir una estructura que duri. Durant tres mesos dissenyo els fluxos de treball, la documentació i els ritmes de comunicació, i acompanyo l'equip fins que es converteixin en hàbit."
         },
         items: {
-            en: ['Workflow design & documentation', 'Tools & task tracking setup', 'Communication & meeting rhythms', 'Team training & handover'],
-            es: ['Diseño y documentación de flujos de trabajo', 'Configuración de herramientas y seguimiento de tareas', 'Ritmos de comunicación y reuniones', 'Formación del equipo y traspaso'],
-            ca: ['Disseny i documentació de fluxos de treball', "Configuració d'eines i seguiment de tasques", 'Ritmes de comunicació i reunions', "Formació de l'equip i traspàs"]
+            en: ['Workflow design & documentation', 'Communication & meeting rhythms', 'Team training & handover'],
+            es: ['Diseño y documentación de flujos de trabajo', 'Ritmos de comunicación y reuniones', 'Formación del equipo y traspaso'],
+            ca: ['Disseny i documentació de fluxos de treball', 'Ritmes de comunicació i reunions', "Formació de l'equip i traspàs"]
         },
         cta: { text: { en: 'Book a call', es: 'Reservar una llamada', ca: 'Reservar una trucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
     },
@@ -131,9 +131,9 @@ export const serviceData = {
             ca: "Una project manager integrada al teu equip uns dies fixos al mes, sense el cost d'una contractació a temps complet. Lidero el lliurament, mantinc les prioritats alineades i milloro el sistema a mesura que creixes."
         },
         items: {
-            en: ['Project delivery & follow-up', 'Planning & prioritization', 'Risk & blocker management', 'Status reporting for leadership'],
-            es: ['Entrega y seguimiento de proyectos', 'Planificación y priorización', 'Gestión de riesgos y bloqueos', 'Informes de estado para dirección'],
-            ca: ['Lliurament i seguiment de projectes', 'Planificació i priorització', 'Gestió de riscos i bloquejos', 'Informes d\'estat per a direcció']
+            en: ['Project delivery & follow-up', 'Risk & blocker management', 'Status reporting for leadership'],
+            es: ['Entrega y seguimiento de proyectos', 'Gestión de riesgos y bloqueos', 'Informes de estado para dirección'],
+            ca: ['Lliurament i seguiment de projectes', 'Gestió de riscos i bloquejos', 'Informes d\'estat per a direcció']
         },
         cta: { text: { en: 'Book a call', es: 'Reservar una llamada', ca: 'Reservar una trucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
     }

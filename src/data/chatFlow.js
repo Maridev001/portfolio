@@ -20,7 +20,7 @@ export const chatFlow = {
     },
 
     service1: {
-        bot: "Ops Sprint (1 month) is a short, agile kick-off for teams that want results fast — Marianna maps how work really flows, sets up the essentials and leaves a clear plan for what comes next.\n\nIncludes: workflow & bottleneck diagnosis, task board & priorities, core team rituals, and a roadmap with next steps.",
+        bot: "Ops Sprint (1 month) is a short, agile kick-off for teams that want results fast — Marianna maps how work really flows, sets up the essentials and leaves a clear plan for what comes next.\n\nIncludes: workflow & bottleneck diagnosis, task board & priorities, and a roadmap with next steps.",
         options: [
             { text: "Book a call to discuss", next: "book" },
             { text: "← See other services", next: "services" },
@@ -29,7 +29,7 @@ export const chatFlow = {
     },
 
     service2: {
-        bot: "Building the Foundations (3 months) is for teams ready to build structure that lasts — Marianna designs the workflows, documentation and communication rhythms, and works alongside the team until they become habit.\n\nIncludes: workflow design & documentation, tools & task tracking setup, communication & meeting rhythms, and team training & handover.",
+        bot: "Building the Foundations (3 months) is for teams ready to build structure that lasts — Marianna designs the workflows, documentation and communication rhythms, and works alongside the team until they become habit.\n\nIncludes: workflow design & documentation, communication & meeting rhythms, and team training & handover.",
         options: [
             { text: "Book a call to discuss", next: "book" },
             { text: "← See other services", next: "services" },
@@ -38,7 +38,7 @@ export const chatFlow = {
     },
 
     service3: {
-        bot: "Fractional Project Manager (ongoing, monthly) puts Marianna inside your team for a set number of days a month, without the cost of a full-time hire — leading delivery, keeping priorities aligned and improving the system as you grow.\n\nIncludes: project delivery & follow-up, planning & prioritization, status reporting for leadership, and continuous improvement.",
+        bot: "Fractional Project Manager (ongoing, monthly) puts Marianna inside your team for a set number of days a month, without the cost of a full-time hire — leading delivery, keeping priorities aligned and improving the system as you grow.\n\nIncludes: project delivery & follow-up, risk & blocker management, and status reporting for leadership.",
         options: [
             { text: "Book a call to discuss", next: "book" },
             { text: "← See other services", next: "services" },
