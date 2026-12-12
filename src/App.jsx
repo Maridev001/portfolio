@@ -7,7 +7,6 @@ import Footer from './components/Footer';
 import Chatbot from './components/Chatbot';
 import ProjectModal from './components/modals/ProjectModal';
 import PMIModal from './components/modals/PMIModal';
-import ServiceModal from './components/modals/ServiceModal';
 import CertModal from './components/modals/CertModal';
 import Home from './pages/Home';
 import PrivacyPolicy from './pages/PrivacyPolicy';
@@ -58,7 +57,6 @@ export default function App() {
                     <Chatbot />
                     <ProjectModal />
                     <PMIModal />
-                    <ServiceModal />
                     <CertModal />
                 </ModalProvider>
             </ThemeProvider>

@@ -1,7 +1,7 @@
 export const modalLabels = {
     en: { role: 'My Role', responsibilities: 'Key Responsibilities', technologies: 'Technologies & Focus Areas', impact: 'Impact', links: 'Project Links', included: "What's included" },
-    es: { role: 'Mi Rol', responsibilities: 'Responsabilidades', technologies: 'Tecnologías y Áreas de Trabajo', impact: 'Impacto', links: 'Enlaces', included: 'Qué incluye' },
-    ca: { role: 'El meu Rol', responsibilities: 'Responsabilitats', technologies: 'Tecnologies i Àrees de Treball', impact: 'Impacte', links: 'Enllaços', included: 'Què inclou' }
+    es: { role: 'Mi rol', responsibilities: 'Responsabilidades', technologies: 'Tecnologías y áreas de trabajo', impact: 'Impacto', links: 'Enlaces', included: 'Qué incluye' },
+    ca: { role: 'El meu rol', responsibilities: 'Responsabilitats', technologies: 'Tecnologies i àrees de treball', impact: 'Impacte', links: 'Enllaços', included: 'Què inclou' }
 };
 
 export const projectData = {
@@ -29,7 +29,7 @@ export const projectData = {
             ca: "El CEO va deixar de fer de project manager i es va tornar a centrar en la visió. L'equip va mantenir un ritme clar i organitzat de la planificació al llançament, amb els bloquejos resolts i els riscos detectats a temps. Un equip remot i multicultural de 10 persones, dos anys i molts sprints fins a arribar al MVP."
         },
         links: [
-            { text: { en: 'Explore the Project', es: 'Ver el Proyecto', ca: 'Veure el Projecte' }, url: 'https://www.fundraisin.app' }
+            { text: { en: 'Explore the Project', es: 'Ver el proyecto', ca: 'Veure el projecte' }, url: 'https://www.fundraisin.app' }
         ]
     },
     redbridge: {
@@ -52,7 +52,7 @@ export const projectData = {
             ca: "El CEO va deixar de portar el projecte en el dia a dia i només entrava a les reunions necessàries. Un equip complex i distribuït de 10 persones es va mantenir organitzat i en marxa durant tot el cicle de vida del projecte."
         },
         links: [
-            { text: { en: 'Visit red·bridge Demo', es: 'Ver Demo de red·bridge', ca: 'Veure Demo de red·bridge' }, url: 'https://redbridge-demo.red.dev/' },
+            { text: { en: 'Visit red·bridge demo', es: 'Ver demo de red·bridge', ca: 'Veure demo de red·bridge' }, url: 'https://redbridge-demo.red.dev/' },
             { text: { en: 'Visit red.dev', es: 'Visitar red.dev', ca: 'Visitar red.dev' }, url: 'https://red.dev' }
         ]
     }
@@ -72,7 +72,7 @@ export const pmiContent = {
     es: {
         title: 'Miembro PMI',
         subtitle: 'Project Management Institute',
-        aboutTitle: 'Sobre mi Membresía',
+        aboutTitle: 'Sobre mi membresía',
         aboutP1: 'Soy miembro activo del <strong>Capítulo PMI Barcelona</strong> — el capítulo local del Project Management Institute, la asociación líder mundial para profesionales de gestión de proyectos.',
         aboutP2: 'También hago voluntariado en el PMI. La membresía y el voluntariado me conectan con una comunidad global de profesionales, recursos de desarrollo profesional continuo y los últimos estándares en gestión de proyectos y operaciones.',
         certTitle: 'Certificación',
@@ -82,7 +82,7 @@ export const pmiContent = {
     ca: {
         title: 'Membre PMI',
         subtitle: 'Project Management Institute',
-        aboutTitle: 'Sobre la meva Membresía',
+        aboutTitle: 'Sobre la meva membresia',
         aboutP1: 'Soc membre actiu del <strong>Capítol PMI Barcelona</strong> — el capítol local del Project Management Institute, l\'associació líder mundial per a professionals de gestió de projectes.',
         aboutP2: 'També faig voluntariat al PMI. La membresía i el voluntariat em connecten amb una comunitat global de professionals, recursos de desenvolupament professional continu i els últims estàndards en gestió de projectes i operacions.',
         certTitle: 'Certificació',
@@ -93,7 +93,7 @@ export const pmiContent = {
 
 export const serviceData = {
     service1: {
-        title: { en: 'Ops Sprint', es: 'Sprint Operativo', ca: 'Sprint Operatiu' },
+        title: { en: 'Ops Sprint', es: 'Sprint operativo', ca: 'Sprint operatiu' },
         duration: { en: '1 month', es: '1 mes', ca: '1 mes' },
         description: {
             en: 'A short, agile kick-off for teams that want to see results fast. In four weeks I map how work really flows, set up the essentials and leave you with a clear plan for what comes next.',
@@ -105,10 +105,10 @@ export const serviceData = {
             es: ['Diagnóstico de flujos y cuellos de botella', 'Tablero de tareas y prioridades', 'Rituales básicos del equipo (planificación, sync semanal, retro)', 'Hoja de ruta con los siguientes pasos'],
             ca: ['Diagnòstic de fluxos i colls d\'ampolla', 'Tauler de tasques i prioritats', "Rituals bàsics de l'equip (planificació, sync setmanal, retro)", 'Full de ruta amb els següents passos']
         },
-        cta: { text: { en: 'Book a Video Call', es: 'Reservar Videollamada', ca: 'Reservar Videotrucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
+        cta: { text: { en: 'Book a call', es: 'Reservar una llamada', ca: 'Reservar una trucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
     },
     service2: {
-        title: { en: 'Building the Foundations', es: 'Construyendo las Bases', ca: 'Construint les Bases' },
+        title: { en: 'Building the Foundations', es: 'Construyendo las bases', ca: 'Construint les bases' },
         duration: { en: '3 months', es: '3 meses', ca: '3 mesos' },
         description: {
             en: 'For teams ready to build structure that lasts. Over three months I design the workflows, documentation and communication rhythms, and work alongside the team until they become habit.',
@@ -120,10 +120,10 @@ export const serviceData = {
             es: ['Diseño y documentación de flujos de trabajo', 'Configuración de herramientas y seguimiento de tareas', 'Ritmos de comunicación y reuniones', 'Formación del equipo y traspaso'],
             ca: ['Disseny i documentació de fluxos de treball', "Configuració d'eines i seguiment de tasques", 'Ritmes de comunicació i reunions', "Formació de l'equip i traspàs"]
         },
-        cta: { text: { en: 'Book a Video Call', es: 'Reservar Videollamada', ca: 'Reservar Videotrucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
+        cta: { text: { en: 'Book a call', es: 'Reservar una llamada', ca: 'Reservar una trucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
     },
     service3: {
-        title: { en: 'Fractional Project Manager', es: 'Project Manager Fraccional', ca: 'Project Manager Fraccional' },
+        title: { en: 'Fractional Project Manager', es: 'Project manager fraccional', ca: 'Project manager fraccional' },
         duration: { en: 'Ongoing · monthly', es: 'Continuo · mensual', ca: 'Continu · mensual' },
         description: {
             en: 'A project manager embedded in your team for a set number of days a month, without the cost of a full-time hire. I lead delivery, keep priorities aligned and improve the system as you grow.',
@@ -135,7 +135,7 @@ export const serviceData = {
             es: ['Entrega y seguimiento de proyectos', 'Planificación y priorización', 'Gestión de riesgos y bloqueos', 'Informes de estado para dirección'],
             ca: ['Lliurament i seguiment de projectes', 'Planificació i priorització', 'Gestió de riscos i bloquejos', 'Informes d\'estat per a direcció']
         },
-        cta: { text: { en: 'Book a Video Call', es: 'Reservar Videollamada', ca: 'Reservar Videotrucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
+        cta: { text: { en: 'Book a call', es: 'Reservar una llamada', ca: 'Reservar una trucada' }, url: 'https://calendly.com/mariprofessional/', external: true }
     }
 };
 

@@ -24,11 +24,11 @@ export default function Footer() {
                     </div>
                     <p className="footer-copy">{t('footer-copy') || '© 2026 Marianna Álvarez. All rights reserved.'}</p>
                     <div className="footer-legal">
-                        <Link to={`/${lang}/privacy-policy`}>Privacy Policy</Link>
+                        <Link to={`/${lang}/privacy-policy`}>{t('legal-privacy')}</Link>
                         <span className="footer-sep">·</span>
-                        <Link to={`/${lang}/legal-notice`}>Legal Notice</Link>
+                        <Link to={`/${lang}/legal-notice`}>{t('legal-notice')}</Link>
                         <span className="footer-sep">·</span>
-                        <Link to={`/${lang}/cookie-policy`}>Cookie Policy</Link>
+                        <Link to={`/${lang}/cookie-policy`}>{t('legal-cookies')}</Link>
                     </div>
                 </div>
             </div>

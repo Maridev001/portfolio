@@ -4,26 +4,28 @@ import { getAllPosts } from '../utils/blog';
 import { setPageMeta } from '../utils/pageMeta';
 import { useLanguage } from '../context/LanguageContext';
 
-function formatDate(dateString) {
+const LOCALES = { en: 'en-US', es: 'es-ES', ca: 'ca-ES' };
+
+function formatDate(dateString, locale) {
     if (!dateString) return null;
     const date = new Date(dateString);
     if (Number.isNaN(date.getTime())) return dateString;
-    const month = date.toLocaleDateString('en-US', { month: 'short' }).toUpperCase();
+    const month = date.toLocaleDateString(locale, { month: 'short' }).toUpperCase();
     return { month, day: date.getDate() };
 }
 
 export default function Blog() {
-    const { lang } = useLanguage();
+    const { lang, t } = useLanguage();
     const posts = getAllPosts();
 
     useEffect(() => {
         return setPageMeta({
             title: 'Blog — Marianna Álvarez',
-            description: 'Notes on project management, operations, and building workflows that hold up as startups grow.',
+            description: t('blog-desc'),
             lang,
             routePath: '/blog',
         });
-    }, [lang]);
+    }, [lang, t]);
 
     return (
         <div className="blog-page">
@@ -31,9 +33,9 @@ export default function Blog() {
                 <h1>Blog</h1>
             </div>
             <div className="blog-list">
-                {posts.length === 0 && <p className="blog-empty">No posts yet.</p>}
+                {posts.length === 0 && <p className="blog-empty">{t('blog-empty')}</p>}
                 {posts.map((post) => {
-                    const date = formatDate(post.date);
+                    const date = formatDate(post.date, LOCALES[lang]);
                     return (
                         <Link to={`/${lang}/blog/${post.slug}`} key={post.slug} className="blog-card">
                             {date && (
@@ -49,7 +51,7 @@ export default function Blog() {
                         </Link>
                     );
                 })}
-                <Link to={`/${lang}/`} className="blog-back">← Back to home</Link>
+                <Link to={`/${lang}/`} className="blog-back">{t('back-home')}</Link>
             </div>
         </div>
     );

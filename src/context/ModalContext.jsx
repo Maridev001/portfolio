@@ -4,11 +4,10 @@ const ModalContext = createContext(null);
 
 export function ModalProvider({ children }) {
     const [projectId, setProjectId] = useState(null);
-    const [serviceId, setServiceId] = useState(null);
     const [certId, setCertId] = useState(null);
     const [pmiOpen, setPmiOpen] = useState(false);
 
-    const anyOpen = Boolean(projectId || serviceId || certId || pmiOpen);
+    const anyOpen = Boolean(projectId || certId || pmiOpen);
 
     useEffect(() => {
         document.body.style.overflow = anyOpen ? 'hidden' : 'auto';
@@ -16,7 +15,6 @@ export function ModalProvider({ children }) {
 
     const closeAll = useCallback(() => {
         setProjectId(null);
-        setServiceId(null);
         setCertId(null);
         setPmiOpen(false);
     }, []);
@@ -31,7 +29,6 @@ export function ModalProvider({ children }) {
 
     const value = {
         projectId, openProject: setProjectId, closeProject: () => setProjectId(null),
-        serviceId, openService: setServiceId, closeService: () => setServiceId(null),
         certId, openCert: setCertId, closeCert: () => setCertId(null),
         pmiOpen, openPMI: () => setPmiOpen(true), closePMI: () => setPmiOpen(false),
     };

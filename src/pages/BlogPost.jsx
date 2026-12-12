@@ -5,7 +5,7 @@ import { setPageMeta, SITE_URL } from '../utils/pageMeta';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function BlogPost() {
-    const { lang } = useLanguage();
+    const { lang, t } = useLanguage();
     const { slug } = useParams();
     const post = getPostBySlug(slug);
 
@@ -42,8 +42,8 @@ export default function BlogPost() {
         return (
             <div className="blog-page">
                 <div className="blog-body">
-                    <p>Post not found.</p>
-                    <Link to={`/${lang}/blog`} className="blog-back">← Back to blog</Link>
+                    <p>{t('blog-not-found')}</p>
+                    <Link to={`/${lang}/blog`} className="blog-back">{t('back-blog')}</Link>
                 </div>
             </div>
         );
@@ -58,13 +58,13 @@ export default function BlogPost() {
             <div className="blog-body">
                 <div dangerouslySetInnerHTML={{ __html: renderMarkdown(post.content) }} />
                 <div className="blog-cta">
-                    <h3>Ready to bring more clarity to how you work?</h3>
-                    <p>Let's talk about what's creating friction in your team.</p>
+                    <h3>{t('blog-cta-title')}</h3>
+                    <p>{t('blog-cta-desc')}</p>
                     <a href="https://calendly.com/mariprofessional/" target="_blank" rel="noreferrer" className="cta-button">
-                        Book a Video Call
+                        {t('cta-final-btn')}
                     </a>
                 </div>
-                <Link to={`/${lang}/blog`} className="blog-back">← Back to blog</Link>
+                <Link to={`/${lang}/blog`} className="blog-back">{t('back-blog')}</Link>
             </div>
         </div>
     );

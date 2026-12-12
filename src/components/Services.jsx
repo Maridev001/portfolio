@@ -1,17 +1,30 @@
 import { useLanguage } from '../context/LanguageContext';
-import { useModal } from '../context/ModalContext';
 import { useFadeIn } from '../hooks/useFadeIn';
+import { serviceData } from '../data/modalContent';
 
-function ServiceCard({ onClick, icon, title, duration }) {
+// Everything a visitor needs to choose a package sits on the card itself:
+// what it is, how long it takes, what's included and how to start.
+function ServiceCard({ id, icon, lang }) {
     const ref = useFadeIn();
+    const service = serviceData[id];
+    const pick = (field) => field[lang] || field.en;
     return (
-        <div className="service-card fade-in" ref={ref} onClick={onClick}>
-            <div className="service-icon">{icon}</div>
-            <div className="service-body">
-                <h3>{title}</h3>
-                <p className="service-duration">{duration}</p>
+        <article className="service-card fade-in" ref={ref}>
+            <div className="service-head">
+                <div className="service-icon">{icon}</div>
+                <div className="service-body">
+                    <h3>{pick(service.title)}</h3>
+                    <p className="service-duration">{pick(service.duration)}</p>
+                </div>
             </div>
-        </div>
+            <p className="service-desc">{pick(service.description)}</p>
+            <ul className="service-list">
+                {pick(service.items).map((item) => <li key={item}>{item}</li>)}
+            </ul>
+            <a className="service-cta-button" href={service.cta.url} target="_blank" rel="noopener noreferrer">
+                {pick(service.cta.text)}
+            </a>
+        </article>
     );
 }
 
@@ -37,31 +50,15 @@ const icon3 = (
 );
 
 export default function Services() {
-    const { t } = useLanguage();
-    const { openService } = useModal();
+    const { lang, t } = useLanguage();
 
     return (
         <section id="services">
             <h2>{t('services-title')}</h2>
             <div className="services-grid">
-                <ServiceCard
-                    onClick={() => openService('service1')}
-                    icon={icon1}
-                    title={t('service1-title') || 'Ops Sprint'}
-                    duration={t('service1-duration') || '1 month'}
-                />
-                <ServiceCard
-                    onClick={() => openService('service2')}
-                    icon={icon2}
-                    title={t('service2-title') || 'Building the Foundations'}
-                    duration={t('service2-duration') || '3 months'}
-                />
-                <ServiceCard
-                    onClick={() => openService('service3')}
-                    icon={icon3}
-                    title={t('service3-title') || 'Fractional Project Manager'}
-                    duration={t('service3-duration') || 'Ongoing · monthly'}
-                />
+                <ServiceCard id="service1" icon={icon1} lang={lang} />
+                <ServiceCard id="service2" icon={icon2} lang={lang} />
+                <ServiceCard id="service3" icon={icon3} lang={lang} />
             </div>
         </section>
     );
