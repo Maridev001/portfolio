@@ -8,9 +8,9 @@ export const projectData = {
     fundraisin: {
         title: 'Fund Raisin',
         description: {
-            en: 'Fund Raisin is a fundraising platform where creators can launch campaigns and offer digital art as rewards for supporters — combining crowdfunding with NFT-based incentives.',
-            es: 'Fund Raisin es una plataforma de recaudación de fondos donde los creadores pueden lanzar campañas y ofrecer arte digital como recompensa a sus colaboradores — combinando crowdfunding con incentivos basados en NFTs.',
-            ca: 'Fund Raisin és una plataforma de finançament col·lectiu on els creadors poden llançar campanyes i oferir art digital com a recompensa als seus col·laboradors — combinant crowdfunding amb incentius basats en NFTs.'
+            en: "Fund Raisin is a fundraising platform where creators launch campaigns and reward their supporters with digital art. It mixes crowdfunding and NFTs.",
+            es: "Fund Raisin es una plataforma de recaudación de fondos donde los creadores lanzan campañas y recompensan con arte digital a quienes les apoyan. Mezcla crowdfunding y NFTs.",
+            ca: "Fund Raisin és una plataforma de micromecenatge on els creadors llancen campanyes i recompensen amb art digital qui els dona suport. Barreja crowdfunding i NFTs."
         },
         role: {
             en: 'Product Owner → Project Manager',
@@ -35,9 +35,9 @@ export const projectData = {
     redbridge: {
         title: 'red·bridge',
         description: {
-            en: 'red·bridge is a blockchain bridge that enables cross-chain transactions between Zcash and Avalanche, allowing users to move assets securely between the two networks.',
-            es: 'red·bridge es un bridge blockchain que permite transacciones entre cadenas de Zcash y Avalanche, permitiendo a los usuarios mover activos de forma segura entre ambas redes.',
-            ca: 'red·bridge és un bridge blockchain que permet transaccions entre cadenes de Zcash i Avalanche, permetent als usuaris moure actius de forma segura entre les dues xarxes.'
+            en: "red·bridge is a blockchain bridge between Zcash and Avalanche. It lets people move assets safely from one network to the other.",
+            es: "red·bridge es un puente blockchain entre Zcash y Avalanche. Permite mover activos de una red a otra de forma segura.",
+            ca: "red·bridge és un pont blockchain entre Zcash i Avalanche. Permet moure actius d'una xarxa a l'altra de manera segura."
         },
         role: { en: 'Project Manager', es: 'Project Manager', ca: 'Project Manager' },
         responsibilities: {
@@ -63,30 +63,30 @@ export const pmiContent = {
         title: 'PMI Member',
         subtitle: 'Project Management Institute',
         aboutTitle: 'About My Membership',
-        aboutP1: 'I am an active member of the <strong>PMI Barcelona Chapter</strong> — the local chapter of the Project Management Institute, the world\'s leading association for project management professionals.',
-        aboutP2: 'I also volunteer with PMI. Membership and volunteering connect me to a global community of practitioners, ongoing professional development resources, and the latest standards in project and operations management.',
+        aboutP1: "I'm a member of the <strong>PMI Barcelona Chapter</strong>, the local branch of the Project Management Institute.",
+        aboutP2: "I also volunteer with the chapter. It keeps me in touch with other project managers and with how the profession is changing.",
         certTitle: 'Certification',
-        certP: 'I hold the <strong>CAPM (Certified Associate in Project Management)</strong> credential — a globally recognized certification demonstrating knowledge of project management fundamentals and the PMI framework.',
+        certP: "I hold the <strong>CAPM (Certified Associate in Project Management)</strong>, PMI's certification on the fundamentals of project management.",
         linkText: 'Visit PMI.org'
     },
     es: {
         title: 'Miembro PMI',
         subtitle: 'Project Management Institute',
         aboutTitle: 'Sobre mi membresía',
-        aboutP1: 'Soy miembro activo del <strong>Capítulo PMI Barcelona</strong> — el capítulo local del Project Management Institute, la asociación líder mundial para profesionales de gestión de proyectos.',
-        aboutP2: 'También hago voluntariado en el PMI. La membresía y el voluntariado me conectan con una comunidad global de profesionales, recursos de desarrollo profesional continuo y los últimos estándares en gestión de proyectos y operaciones.',
+        aboutP1: "Soy miembro del <strong>PMI Barcelona Chapter</strong>, la sede local del Project Management Institute.",
+        aboutP2: "También hago voluntariado en el chapter. Me mantiene en contacto con otros project managers y al día de cómo evoluciona la profesión.",
         certTitle: 'Certificación',
-        certP: 'Tengo la certificación <strong>CAPM (Certified Associate in Project Management)</strong> — una certificación reconocida globalmente que demuestra conocimiento de los fundamentos de gestión de proyectos y el marco PMI.',
+        certP: "Tengo la certificación <strong>CAPM (Certified Associate in Project Management)</strong>, la certificación del PMI sobre los fundamentos de la gestión de proyectos.",
         linkText: 'Visitar PMI.org'
     },
     ca: {
         title: 'Membre PMI',
         subtitle: 'Project Management Institute',
         aboutTitle: 'Sobre la meva membresia',
-        aboutP1: 'Soc membre actiu del <strong>Capítol PMI Barcelona</strong> — el capítol local del Project Management Institute, l\'associació líder mundial per a professionals de gestió de projectes.',
-        aboutP2: 'També faig voluntariat al PMI. La membresía i el voluntariat em connecten amb una comunitat global de professionals, recursos de desenvolupament professional continu i els últims estàndards en gestió de projectes i operacions.',
+        aboutP1: "Soc membre del <strong>PMI Barcelona Chapter</strong>, la seu local del Project Management Institute.",
+        aboutP2: "També faig voluntariat al chapter. Em manté en contacte amb altres project managers i al dia de com evoluciona la professió.",
         certTitle: 'Certificació',
-        certP: 'Tinc la certificació <strong>CAPM (Certified Associate in Project Management)</strong> — una certificació reconeguda globalment que demostra coneixement dels fonaments de gestió de projectes i el marc PMI.',
+        certP: "Tinc la certificació <strong>CAPM (Certified Associate in Project Management)</strong>, la certificació del PMI sobre els fonaments de la gestió de projectes.",
         linkText: 'Visitar PMI.org'
     }
 };
@@ -96,9 +96,9 @@ export const serviceData = {
         title: { en: 'Ops Sprint', es: 'Sprint operativo', ca: 'Sprint operatiu' },
         duration: { en: '1 month', es: '1 mes', ca: '1 mes' },
         description: {
-            en: 'A short, agile kick-off for teams that want to see results fast. In four weeks I map how work really flows, set up the essentials and leave you with a clear plan for what comes next.',
-            es: 'Un arranque corto y ágil para equipos que quieren ver resultados rápido. En cuatro semanas analizo cómo fluye realmente el trabajo, pongo en marcha lo esencial y te dejo un plan claro de los siguientes pasos.',
-            ca: "Un inici curt i àgil per a equips que volen veure resultats ràpid. En quatre setmanes analitzo com flueix realment la feina, poso en marxa l'essencial i et deixo un pla clar dels següents passos."
+            en: "Four weeks to see where things stand and get moving. I look at how work really flows, set up the basics and leave you a clear plan for what comes next.",
+            es: "Cuatro semanas para ver dónde estáis y empezar a moveros. Miro cómo fluye de verdad el trabajo, monto lo básico y te dejo un plan claro para lo que viene.",
+            ca: "Quatre setmanes per veure on sou i començar a moure-us. Miro com flueix de debò la feina, munto el bàsic i et deixo un pla clar per al que ve."
         },
         items: {
             en: ['Diagnosis of workflows & bottlenecks', 'Task board & priorities set up', 'Roadmap with next steps'],
@@ -111,9 +111,9 @@ export const serviceData = {
         title: { en: 'Building the Foundations', es: 'Construyendo las bases', ca: 'Construint les bases' },
         duration: { en: '3 months', es: '3 meses', ca: '3 mesos' },
         description: {
-            en: 'For teams ready to build structure that lasts. Over three months I design the workflows, documentation and communication rhythms, and work alongside the team until they become habit.',
-            es: 'Para equipos listos para construir una estructura que dure. Durante tres meses diseño los flujos de trabajo, la documentación y los ritmos de comunicación, y acompaño al equipo hasta que se conviertan en hábito.',
-            ca: "Per a equips preparats per construir una estructura que duri. Durant tres mesos dissenyo els fluxos de treball, la documentació i els ritmes de comunicació, i acompanyo l'equip fins que es converteixin en hàbit."
+            en: "Three months to put order in place and make it stick. I design the workflows, documentation and meeting rhythm with the team, and stay until it's simply how you work.",
+            es: "Tres meses para poner orden y que se quede. Diseño con el equipo los flujos, la documentación y el ritmo de reuniones, y me quedo hasta que sea vuestra forma de trabajar.",
+            ca: "Tres mesos per posar ordre i que es quedi. Dissenyo amb l'equip els fluxos, la documentació i el ritme de reunions, i em quedo fins que sigui la vostra manera de treballar."
         },
         items: {
             en: ['Workflow design & documentation', 'Communication & meeting rhythms', 'Team training & handover'],
@@ -126,9 +126,9 @@ export const serviceData = {
         title: { en: 'Fractional Project Manager', es: 'Project manager fraccional', ca: 'Project manager fraccional' },
         duration: { en: 'Ongoing · monthly', es: 'Continuo · mensual', ca: 'Continu · mensual' },
         description: {
-            en: 'A project manager embedded in your team for a set number of days a month, without the cost of a full-time hire. I lead delivery, keep priorities aligned and improve the system as you grow.',
-            es: 'Una project manager integrada en tu equipo unos días fijos al mes, sin el coste de una contratación a tiempo completo. Lidero la entrega, mantengo las prioridades alineadas y mejoro el sistema a medida que creces.',
-            ca: "Una project manager integrada al teu equip uns dies fixos al mes, sense el cost d'una contractació a temps complet. Lidero el lliurament, mantinc les prioritats alineades i milloro el sistema a mesura que creixes."
+            en: "A few fixed days a month as your project manager, without a full-time hire. I keep projects on track, watch the risks and keep leadership up to date.",
+            es: "Unos días fijos al mes como tu project manager, sin contratar a tiempo completo. Mantengo los proyectos en marcha, vigilo los riesgos y tengo a la dirección al día.",
+            ca: "Uns dies fixos al mes com la teva project manager, sense contractar a temps complet. Mantinc els projectes en marxa, vigilo els riscos i tinc la direcció al dia."
         },
         items: {
             en: ['Project delivery & follow-up', 'Risk & blocker management', 'Status reporting for leadership'],

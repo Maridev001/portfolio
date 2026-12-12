@@ -1,6 +1,6 @@
 export const chatFlow = {
     welcome: {
-        bot: "Hi! 👋 I'm here to help you learn more about Marianna's work and services.\n\nWhat would you like to know?",
+        bot: "Hi! I can tell you about Marianna's work and how she could help your team.\n\nWhat would you like to know?",
         options: [
             { text: "What services do you offer?", next: "services" },
             { text: "How does the process work?", next: "process" },
@@ -10,7 +10,7 @@ export const chatFlow = {
     },
 
     services: {
-        bot: "Marianna offers three support packages depending on what your team needs:\n\n• Ops Sprint (1 month)\n• Building the Foundations (3 months)\n• Fractional Project Manager (ongoing, monthly)\n\nWant to know more about any of them?",
+        bot: "Marianna works in three ways, depending on what your team needs:\n\n• Ops Sprint (1 month)\n• Building the Foundations (3 months)\n• Fractional Project Manager (ongoing, monthly)\n\nWhich one would you like to know more about?",
         options: [
             { text: "Ops Sprint", next: "service1" },
             { text: "Building the Foundations", next: "service2" },
@@ -20,42 +20,42 @@ export const chatFlow = {
     },
 
     service1: {
-        bot: "Ops Sprint (1 month) is a short, agile kick-off for teams that want results fast — Marianna maps how work really flows, sets up the essentials and leaves a clear plan for what comes next.\n\nIncludes: workflow & bottleneck diagnosis, task board & priorities, and a roadmap with next steps.",
+        bot: "Ops Sprint (1 month): four weeks to see where things stand and get moving. Marianna looks at how work really flows, sets up the basics and leaves you a clear plan.\n\nIncludes: workflow & bottleneck diagnosis, task board & priorities, and a roadmap with next steps.",
         options: [
-            { text: "Book a call to discuss", next: "book" },
+            { text: "Book a call", next: "book" },
             { text: "← See other services", next: "services" },
             { text: "← Start over", next: "welcome" }
         ]
     },
 
     service2: {
-        bot: "Building the Foundations (3 months) is for teams ready to build structure that lasts — Marianna designs the workflows, documentation and communication rhythms, and works alongside the team until they become habit.\n\nIncludes: workflow design & documentation, communication & meeting rhythms, and team training & handover.",
+        bot: "Building the Foundations (3 months): three months to put order in place and make it stick. Marianna designs the workflows, documentation and meeting rhythm with your team, and stays until it's simply how you work.\n\nIncludes: workflow design & documentation, communication & meeting rhythms, and team training & handover.",
         options: [
-            { text: "Book a call to discuss", next: "book" },
+            { text: "Book a call", next: "book" },
             { text: "← See other services", next: "services" },
             { text: "← Start over", next: "welcome" }
         ]
     },
 
     service3: {
-        bot: "Fractional Project Manager (ongoing, monthly) puts Marianna inside your team for a set number of days a month, without the cost of a full-time hire — leading delivery, keeping priorities aligned and improving the system as you grow.\n\nIncludes: project delivery & follow-up, risk & blocker management, and status reporting for leadership.",
+        bot: "Fractional Project Manager (ongoing): a few fixed days a month with Marianna as your project manager, without a full-time hire. She keeps projects on track, watches the risks and keeps leadership up to date.\n\nIncludes: project delivery & follow-up, risk & blocker management, and status reporting for leadership.",
         options: [
-            { text: "Book a call to discuss", next: "book" },
+            { text: "Book a call", next: "book" },
             { text: "← See other services", next: "services" },
             { text: "← Start over", next: "welcome" }
         ]
     },
 
     process: {
-        bot: "It works in steps, and you can join at the one that fits you:\n\n01 → Discovery Call — we talk about where things stand and what's creating friction.\n\n02 → Diagnose (Ops Sprint, 1 month) — mapping workflows, ownership and risks, and setting up the essentials.\n\n03 → Build (Building the Foundations, 3 months) — designing workflows, documentation and team rhythms until they stick.\n\n04 → Lead (Fractional PM, ongoing) — Marianna stays embedded as your project manager while you lead the vision.",
+        bot: "You can start at whichever step fits you:\n\n01 → Discovery call: we talk about how things are going and what's getting in the way.\n\n02 → Diagnose (Ops Sprint, 1 month): mapping workflows, ownership and risks, and setting up the basics.\n\n03 → Build (Building the Foundations, 3 months): workflows, documentation and team rhythm, until they stick.\n\n04 → Lead (Fractional PM, ongoing): Marianna stays on as your project manager while you focus on the vision.",
         options: [
-            { text: "Book a discovery call", next: "book" },
+            { text: "Book a call", next: "book" },
             { text: "← Back", next: "welcome" }
         ]
     },
 
     experience: {
-        bot: "Marianna has 6 years of experience in tech, 3 of them as a project manager, after starting in UX and product ownership.\n\nKey projects:\n• Fund Raisin — PM for a Web3 fundraising platform.\n• red·bridge — PM for a Zcash ↔ Avalanche blockchain bridge.\n\nShe's CAPM certified, and an active member and volunteer of the PMI Barcelona Chapter.",
+        bot: "Marianna has 6 years in tech, the last 3 as a project manager. She started in UX and product.\n\nMain projects:\n• Fund Raisin: PM for a Web3 fundraising platform.\n• red·bridge: PM for a blockchain bridge between Zcash and Avalanche.\n\nShe's CAPM certified and a member and volunteer of the PMI Barcelona Chapter.",
         options: [
             { text: "Tell me about Fund Raisin", next: "exp_fr" },
             { text: "Tell me about red·bridge", next: "exp_rb" },
@@ -80,15 +80,15 @@ export const chatFlow = {
     },
 
     contact: {
-        bot: "You can reach Marianna through the contact form on this page, or on LinkedIn: linkedin.com/in/majoalfig\n\nOr book a video call directly — it's the fastest way to get started.",
+        bot: "You can write to Marianna through the contact form on this page, or find her on LinkedIn: linkedin.com/in/majoalfig\n\nIf you'd rather talk, book a call.",
         options: [
-            { text: "Book a video call", next: "book" },
+            { text: "Book a call", next: "book" },
             { text: "← Back", next: "welcome" }
         ]
     },
 
     book: {
-        bot: "Great! You can pick a time that works for you directly on Marianna's calendar. 📅",
+        bot: "You can pick a time that suits you on Marianna's calendar.",
         options: [
             { text: "Open booking page", next: "open_cal" },
             { text: "← Start over", next: "welcome" }

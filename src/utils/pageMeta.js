@@ -4,9 +4,9 @@ const DEFAULT_LANG = 'en';
 
 const DEFAULTS = {
     title: 'Marianna Álvarez — Project Manager',
-    description: 'Project Manager (CAPM) with 6 years in tech, for startups and established companies. Clear workflows, managed risks and aligned teams. Barcelona and remote.',
+    description: 'Project manager (CAPM) with 6 years in tech. I run the day-to-day of projects for startups and larger companies, from Barcelona or remotely.',
     ogTitle: 'Marianna Álvarez — Project Manager',
-    ogDescription: 'Project manager for tech teams, from startups to established companies. Clear workflows, managed risks and aligned teams.',
+    ogDescription: 'Project manager for tech teams, from startups to larger companies. Based in Barcelona, also working remotely.',
 };
 
 function setMeta(name, content) {
